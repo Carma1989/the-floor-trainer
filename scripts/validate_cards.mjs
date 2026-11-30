@@ -1,5 +1,6 @@
 import fs from 'fs';
 import path from 'path';
+import crypto from 'crypto';
 import { DEFAULT_CATEGORIES } from '../src/data/categories.js';
 import { buildSmartChoices } from '../src/utils/choices.js';
 
@@ -21,8 +22,22 @@ for (const cat of DEFAULT_CATEGORIES) {
     errors.push(`Category missing id or name: ${JSON.stringify(cat)}`);
     continue;
   }
+  const catHashes = new Set();
   for (const item of cat.items || []) {
     totalCards++;
+    if (item.imageUrl) {
+      let imgKey = item.imageUrl;
+      if (imgKey.startsWith('/')) {
+        const fp = path.join(PUBLIC_DIR, imgKey);
+        if (fs.existsSync(fp)) {
+          imgKey = 'FILE:' + crypto.createHash('md5').update(fs.readFileSync(fp)).digest('hex');
+        }
+      }
+      if (catHashes.has(imgKey)) {
+        errors.push(`[${cat.id}/${item.id}] Duplicate image within same category: ${item.name}`);
+      }
+      catHashes.add(imgKey);
+    }
     if (!item.id || !item.name) {
       errors.push(`[${cat.id}] Card missing id or name: ${JSON.stringify(item)}`);
     }

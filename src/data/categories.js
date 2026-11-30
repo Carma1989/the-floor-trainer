@@ -1272,14 +1272,6 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "/media/5b96918c5363.jpg"
       },
       {
-        "id": "spic-4fb8f282",
-        "name": "Koper ogrodowy",
-        "aliases": [
-          "koperek"
-        ],
-        "imageUrl": "/media/c456df5823f1.jpg"
-      },
-      {
         "id": "spic-81f88c5d",
         "name": "Pietruszka (natka)",
         "aliases": [],
@@ -1358,12 +1350,6 @@ export const DEFAULT_CATEGORIES = [
         "name": "Kardamon czarny",
         "aliases": [],
         "imageUrl": "/media/a56126b851c4.jpg"
-      },
-      {
-        "id": "spic-9d5b736c",
-        "name": "Kolendra (liście)",
-        "aliases": [],
-        "imageUrl": "/media/b9ffc8f6b703.jpg"
       }
     ]
   },
@@ -1738,12 +1724,6 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "/media/a3f055fd6055.jpg"
       },
       {
-        "id": "dog_-f943e844",
-        "name": "Malamut",
-        "aliases": [],
-        "imageUrl": "/media/aa4238e61d03.jpg"
-      },
-      {
         "id": "dog_-d19b6929",
         "name": "Leonberger",
         "aliases": [],
@@ -2054,28 +2034,10 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "/media/63beff0840fe.jpg"
       },
       {
-        "id": "cat_-faa0fa9f",
-        "name": "Kot kartuski",
-        "aliases": [],
-        "imageUrl": "/media/7a076bbb70fe.jpg"
-      },
-      {
         "id": "cat_-fbdb2b37",
         "name": "Kot bombayski",
         "aliases": [],
         "imageUrl": "/media/7c079cb5420f.jpg"
-      },
-      {
-        "id": "cat_-b3b084ce",
-        "name": "Kot selkirk rex",
-        "aliases": [],
-        "imageUrl": "/media/750b18aa951d.jpg"
-      },
-      {
-        "id": "cat_-febaad58",
-        "name": "Kot kornwalijski",
-        "aliases": [],
-        "imageUrl": "/media/cfa81a2f8236.jpg"
       },
       {
         "id": "cat_-ff10e27c",
@@ -9525,12 +9487,6 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "/media/ac98d1697cfb.jpg"
       },
       {
-        "id": "usa_-f009a05b",
-        "name": "Brama Łukowa (Gateway Arch)",
-        "aliases": [],
-        "imageUrl": "/media/2fe71fa4ea05.jpg"
-      },
-      {
         "id": "usa_-65bd9b68",
         "name": "Super Bowl",
         "aliases": [],
@@ -10335,7 +10291,7 @@ export const DEFAULT_CATEGORIES = [
           "final cut pro",
           "fcp"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20fill%3D%22%23000000%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EApple%3C%2Ftitle%3E%3Cpath%20d%3D%22M12.152%206.896c-.948%200-2.415-1.078-3.96-1.04-2.04.027-3.91%201.183-4.961%203.014-2.117%203.675-.546%209.103%201.519%2012.09%201.013%201.454%202.208%203.09%203.792%203.039%201.52-.065%202.09-.987%203.935-.987%201.831%200%202.35.987%203.96.948%201.637-.026%202.676-1.48%203.676-2.948%201.156-1.688%201.636-3.325%201.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04%202.48-4.494%202.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675%201.09-4.61%201.09zM15.53%203.83c.843-1.012%201.4-2.427%201.245-3.83-1.207.052-2.662.805-3.532%201.818-.78.896-1.454%202.338-1.273%203.714%201.338.104%202.715-.688%203.559-1.701%22%2F%3E%3C%2Fsvg%3E"
+        "imageUrl": "/logos/cont-finalcut.png"
       },
       {
         "id": "sca-569248c2",
@@ -15672,7 +15628,7 @@ export const DEFAULT_CATEGORIES = [
           "final cut pro",
           "fcp"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20fill%3D%22%23000000%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EApple%3C%2Ftitle%3E%3Cpath%20d%3D%22M12.152%206.896c-.948%200-2.415-1.078-3.96-1.04-2.04.027-3.91%201.183-4.961%203.014-2.117%203.675-.546%209.103%201.519%2012.09%201.013%201.454%202.208%203.09%203.792%203.039%201.52-.065%202.09-.987%203.935-.987%201.831%200%202.35.987%203.96.948%201.637-.026%202.676-1.48%203.676-2.948%201.156-1.688%201.636-3.325%201.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04%202.48-4.494%202.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675%201.09-4.61%201.09zM15.53%203.83c.843-1.012%201.4-2.427%201.245-3.83-1.207.052-2.662.805-3.532%201.818-.78.896-1.454%202.338-1.273%203.714%201.338.104%202.715-.688%203.559-1.701%22%2F%3E%3C%2Fsvg%3E"
+        "imageUrl": "/logos/cont-finalcut.png"
       },
       {
         "id": "cont-blender",
@@ -15735,7 +15691,7 @@ export const DEFAULT_CATEGORIES = [
           "logic pro",
           "logic"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20fill%3D%22%23000000%22%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%3Ctitle%3EApple%3C%2Ftitle%3E%3Cpath%20d%3D%22M12.152%206.896c-.948%200-2.415-1.078-3.96-1.04-2.04.027-3.91%201.183-4.961%203.014-2.117%203.675-.546%209.103%201.519%2012.09%201.013%201.454%202.208%203.09%203.792%203.039%201.52-.065%202.09-.987%203.935-.987%201.831%200%202.35.987%203.96.948%201.637-.026%202.676-1.48%203.676-2.948%201.156-1.688%201.636-3.325%201.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04%202.48-4.494%202.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675%201.09-4.61%201.09zM15.53%203.83c.843-1.012%201.4-2.427%201.245-3.83-1.207.052-2.662.805-3.532%201.818-.78.896-1.454%202.338-1.273%203.714%201.338.104%202.715-.688%203.559-1.701%22%2F%3E%3C%2Fsvg%3E"
+        "imageUrl": "/logos/cont-logicpro.png"
       },
       {
         "id": "cont-ableton",
