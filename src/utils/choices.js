@@ -60,15 +60,34 @@ function makeMirrorWordVariants(word) {
   return [...variants];
 }
 
+const STRIP_PARENS_CATS = new Set([
+  'crossword',
+  'orthography_words',
+  'english_proverbs',
+  'english_rebuses',
+  'roman_math',
+]);
+
+function formatChoiceLabel(name, catId) {
+  if (!name || typeof name !== 'string') return '';
+  if (catId === 'crossword') {
+    const m = name.match(/^([A-ZĄĆĘŁŃÓŚŹŻ])\s*(?:\(.+\))?$/i);
+    return m ? m[1].toUpperCase() : name.replace(/\s*\([^)]*\)\s*/g, '').trim();
+  }
+  if (STRIP_PARENS_CATS.has(catId)) {
+    return name.replace(/\s*\([^)]*\)\s*/g, '').trim();
+  }
+  return name;
+}
+
 function makeCrosswordDistractors(name) {
-  const m = name.match(/^([A-ZĄĆĘŁŃÓŚŹŻ])\s*(\(.+\))$/);
+  const m = name.match(/^([A-ZĄĆĘŁŃÓŚŹŻ])\s*(?:\(.+\))?$/i);
   if (!m) return [];
-  const [, letter, rest] = m;
-  const confusable = ['A', 'E', 'O', 'I', 'K', 'M', 'R', 'S', 'T', 'L', 'N', 'P', 'W', 'Z']
+  const letter = m[1].toUpperCase();
+  return ['A', 'E', 'O', 'I', 'K', 'M', 'R', 'S', 'T', 'L', 'N', 'P', 'W', 'Z']
     .filter(l => l !== letter)
     .sort(() => Math.random() - 0.5)
     .slice(0, 2);
-  return confusable.map(l => `${l} ${rest}`);
 }
 
 function similarityScore(targetName, candidateName) {
@@ -161,29 +180,36 @@ export function detectPersonGender(name) {
 
 export function buildSmartChoices(currentItem, categoryItems = [], fallbackPool = []) {
   if (!currentItem) return [];
-  const target = currentItem.name;
   const catId = currentItem.categoryId || '';
+  const target = formatChoiceLabel(currentItem.name, catId);
   const basePool = categoryItems.length >= 3 ? categoryItems : fallbackPool;
+
+  const targetOpt = {
+    ...currentItem,
+    name: target,
+    isCorrect: true,
+  };
 
   const makeOptionObj = (name, idx) => ({
     id: `opt-${idx}-${name}`,
-    name,
+    name: formatChoiceLabel(name, catId),
+    isCorrect: false,
   });
 
-  // 1. Crossword: keep the same two words in parentheses, vary only the intersecting letter
+  // 1. Crossword: vary only the intersecting letter (never show the two words in parentheses)
   if (catId === 'crossword') {
-    const cw = makeCrosswordDistractors(target);
+    const cw = makeCrosswordDistractors(currentItem.name);
     if (cw.length === 2) {
-      return [currentItem, makeOptionObj(cw[0], 1), makeOptionObj(cw[1], 2)]
+      return [targetOpt, makeOptionObj(cw[0], 1), makeOptionObj(cw[1], 2)]
         .sort(() => Math.random() - 0.5);
     }
   }
 
-  // 2. Orthography: generate plausible spelling traps (ó/u, rz/ż, ch/h)
+  // 2. Orthography: generate plausible spelling traps (ó/u, rz/ż, ch/h) without "(Błąd: ...)"
   if (catId === 'orthography_words') {
     const ortho = makeOrthographyVariants(target).sort(() => Math.random() - 0.5);
     if (ortho.length >= 2) {
-      return [currentItem, makeOptionObj(ortho[0], 1), makeOptionObj(ortho[1], 2)]
+      return [targetOpt, makeOptionObj(ortho[0], 1), makeOptionObj(ortho[1], 2)]
         .sort(() => Math.random() - 0.5);
     }
   }
@@ -192,32 +218,50 @@ export function buildSmartChoices(currentItem, categoryItems = [], fallbackPool 
   if (catId === 'wspak_mirror') {
     const traps = makeMirrorWordVariants(target).sort(() => Math.random() - 0.5);
     if (traps.length >= 2) {
-      return [currentItem, makeOptionObj(traps[0], 1), makeOptionObj(traps[1], 2)]
+      return [targetOpt, makeOptionObj(traps[0], 1), makeOptionObj(traps[1], 2)]
         .sort(() => Math.random() - 0.5);
     }
   }
 
-  // 4. Numeric categories (powers_geometry, roman_math): pick numerically closest distractors
+  // 4. Numeric categories (powers_geometry, roman_math): pick numerically closest unique distractors
   if (catId === 'powers_geometry' || catId === 'roman_math') {
     const targetNum = parseInt(target, 10);
     if (!Number.isNaN(targetNum)) {
-      const numericPool = basePool
-        .filter(it => it.name.toLowerCase() !== target.toLowerCase())
-        .map(it => ({ item: it, num: parseInt(it.name, 10) }))
-        .filter(x => !Number.isNaN(x.num))
-        .sort((a, b) => Math.abs(a.num - targetNum) - Math.abs(b.num - targetNum));
+      const seenNums = new Set([target.toLowerCase()]);
+      const numericPool = [];
+      for (const it of basePool) {
+        const label = formatChoiceLabel(it.name, catId);
+        const key = label.toLowerCase();
+        const num = parseInt(label, 10);
+        if (!Number.isNaN(num) && !seenNums.has(key)) {
+          seenNums.add(key);
+          numericPool.push({ item: it, label, num });
+        }
+      }
+      numericPool.sort((a, b) => Math.abs(a.num - targetNum) - Math.abs(b.num - targetNum));
 
       if (numericPool.length >= 2) {
-        const near = numericPool.slice(0, 5).sort(() => Math.random() - 0.5).slice(0, 2).map(x => x.item);
-        return [currentItem, ...near].sort(() => Math.random() - 0.5);
+        const near = numericPool
+          .slice(0, 5)
+          .sort(() => Math.random() - 0.5)
+          .slice(0, 2)
+          .map(x => ({ ...x.item, name: x.label, isCorrect: false }));
+        return [targetOpt, ...near].sort(() => Math.random() - 0.5);
       }
     }
   }
 
   // 5. General smart selection: score candidates by lexical/length similarity, pick 2 from top 6
-  const withoutTarget = basePool.filter(
-    it => it.name.toLowerCase() !== target.toLowerCase()
-  );
+  const seenLabels = new Set([target.toLowerCase()]);
+  const withoutTarget = [];
+  for (const it of basePool) {
+    const label = formatChoiceLabel(it.name, catId);
+    const key = label.toLowerCase();
+    if (!seenLabels.has(key)) {
+      seenLabels.add(key);
+      withoutTarget.push({ ...it, name: label, isCorrect: false });
+    }
+  }
 
   let candidatePool = withoutTarget;
   if (PEOPLE_CATEGORY_IDS.has(catId)) {
@@ -239,5 +283,5 @@ export function buildSmartChoices(currentItem, categoryItems = [], fallbackPool 
   const topPool = candidates.slice(0, Math.min(6, candidates.length)).map(c => c.item);
   const picked = topPool.sort(() => Math.random() - 0.5).slice(0, 2);
 
-  return [currentItem, ...picked].sort(() => Math.random() - 0.5);
+  return [targetOpt, ...picked].sort(() => Math.random() - 0.5);
 }

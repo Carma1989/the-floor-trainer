@@ -138,7 +138,7 @@ export function MobileDuel2P({ categories, selectedCategory, onSelectCategory })
       lastEvent: override.lastEvent !== undefined ? override.lastEvent : lastEvent,
       cardCategoryId: item?.categoryId || null,
       cardItemId: item?.id || null,
-      choices: opts.map(o => ({ id: o.id, name: o.name })),
+      choices: opts.map(o => ({ id: o.id, name: o.name, isCorrect: Boolean(o.isCorrect) })),
     });
   }, [
     duelMode, onlineRole, phase, p1Name, p2Name, p1Time, p2Time,
@@ -225,7 +225,7 @@ export function MobileDuel2P({ categories, selectedCategory, onSelectCategory })
     }
 
     const label = OPTION_LABELS[optionIdx] || '';
-    const isCorrect = option.name.toLowerCase() === currentItem.name.toLowerCase();
+    const isCorrect = option.isCorrect ?? (option.id === currentItem.id || option.name.toLowerCase() === currentItem.name.toLowerCase());
     const actorName = activePlayer === 1 ? (p1Name || 'Gracz 1') : (p2Name || 'Gracz 2');
 
     if (isCorrect) {
@@ -282,9 +282,9 @@ export function MobileDuel2P({ categories, selectedCategory, onSelectCategory })
         if (msg.action === 'pass') {
           triggerPenaltyPass(null, { player: 2, playerName: p2Name || 'Gracz 2', pass: true });
         } else if (msg.action === 'pick' && currentItem) {
-          const opt = choices.find(c => c.name === msg.optionName) || { id: msg.optionId, name: msg.optionName };
+          const opt = choices.find(c => c.id === msg.optionId || c.name === msg.optionName) || { id: msg.optionId, name: msg.optionName };
           const label = OPTION_LABELS[msg.optionIdx] || '';
-          const isCorrect = opt.name.toLowerCase() === currentItem.name.toLowerCase();
+          const isCorrect = opt.isCorrect ?? (opt.id === currentItem.id || opt.name.toLowerCase() === currentItem.name.toLowerCase());
           if (isCorrect) {
             sound.playCorrect();
             setLastEvent({ player: 2, playerName: p2Name || 'Gracz 2', label, choiceName: opt.name, correct: true });

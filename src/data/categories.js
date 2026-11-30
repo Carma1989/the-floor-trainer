@@ -6951,20 +6951,21 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3EK%20%2B%20%F0%9F%A6%9E%20%2B%20%C3%93W%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
-        "id": "reb-most",
-        "name": "Most",
-        "aliases": [
-          "most"
-        ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3EM%20%2B%20%F0%9F%90%9D%20%2B%20T%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
+              "id": "reb-krolik",
+              "name": "Królik",
+              "aliases": [
+                      "krolik",
+                      "królik"
+              ],
+              "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%F0%9F%91%91%20%2B%20IK%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
-        "id": "reb-worek",
-        "name": "Worek",
-        "aliases": [
-          "worek"
-        ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3EW%20%2B%20%F0%9F%A6%85%20%2B%20K%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
+              "id": "reb-dzwonek",
+              "name": "Dzwonek",
+              "aliases": [
+                      "dzwonek"
+              ],
+              "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%F0%9F%94%94%20%2B%20EK%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "reb-tulipan",
@@ -6983,12 +6984,13 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%F0%9F%92%A8%20%2B%20%F0%9F%A7%82%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
-        "id": "reb-zamek",
-        "name": "Zamek",
-        "aliases": [
-          "zamek"
-        ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3EZA%20%2B%20%F0%9F%90%90%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
+              "id": "reb-slonce",
+              "name": "Słońce",
+              "aliases": [
+                      "slonce",
+                      "słońce"
+              ],
+              "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%F0%9F%90%98%20%2B%20CE%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "reb-hotdog",
@@ -7132,12 +7134,14 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%E2%98%80%EF%B8%8F%20%2B%20%F0%9F%94%A5%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
-        "id": "reb-snowman2",
-        "name": "Snowflake (Płatek śniegu)",
-        "aliases": [
-          "snowflake"
-        ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%E2%9D%84%EF%B8%8F%20%2B%20%F0%9F%8C%BD%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
+              "id": "reb-dragonfly",
+              "name": "Dragonfly (Ważka)",
+              "aliases": [
+                      "dragonfly",
+                      "wazka",
+                      "ważka"
+              ],
+              "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%F0%9F%90%89%20%2B%20%F0%9F%AA%B0%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "reb-mailbox",
@@ -7166,12 +7170,13 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%F0%9F%8E%B5%20%2B%20%F0%9F%93%96%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
-        "id": "reb-kotek",
-        "name": "Kotek",
-        "aliases": [
-          "kotek"
-        ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3EK%20%2B%20%F0%9F%85%BE%EF%B8%8F%20%2B%20%F0%9F%A7%B1%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
+              "id": "reb-mlotek",
+              "name": "Młotek",
+              "aliases": [
+                      "mlotek",
+                      "młotek"
+              ],
+              "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EPOLSKI%20REBUS%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22435%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%22110%22%3E%F0%9F%94%A8%20%2B%20EK%3C%2Ftext%3E%0A%20%20%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "reb-zegarek",
@@ -7614,7 +7619,7 @@ export const DEFAULT_CATEGORIES = [
           "piece of cake",
           "bulka z maslem"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EA%20piece%20of%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EA%20piece%20of%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-2",
@@ -7624,7 +7629,7 @@ export const DEFAULT_CATEGORIES = [
           "break a leg",
           "polamania nog"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBreak%20a%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBreak%20a%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-3",
@@ -7633,7 +7638,7 @@ export const DEFAULT_CATEGORIES = [
           "never",
           "better late than never"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2275%22%3EBetter%20late%20than%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2275%22%3EBetter%20late%20than%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-4",
@@ -7642,7 +7647,7 @@ export const DEFAULT_CATEGORIES = [
           "cover",
           "book by its cover"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EDon%27t%20judge%20a%20book%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eby%20its%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EDon't%20judge%20a%20book%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eby%20its%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-5",
@@ -7652,7 +7657,7 @@ export const DEFAULT_CATEGORIES = [
           "blue moon",
           "raz na ruski rok"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EOnce%20in%20a%20blue%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EOnce%20in%20a%20blue%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-6",
@@ -7661,7 +7666,7 @@ export const DEFAULT_CATEGORIES = [
           "pigs",
           "when pigs fly"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EWhen%20...%20fly%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EWhen%20...%20fly%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-7",
@@ -7670,7 +7675,7 @@ export const DEFAULT_CATEGORIES = [
           "stone",
           "two birds with one stone"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EKill%20two%20birds%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ewith%20one%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EKill%20two%20birds%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ewith%20one%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-8",
@@ -7679,7 +7684,7 @@ export const DEFAULT_CATEGORIES = [
           "worm",
           "early bird"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20early%20bird%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ecatches%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20early%20bird%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ecatches%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-9",
@@ -7688,7 +7693,7 @@ export const DEFAULT_CATEGORIES = [
           "bullet",
           "bite the bullet"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBite%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBite%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-10",
@@ -7697,7 +7702,7 @@ export const DEFAULT_CATEGORIES = [
           "nail",
           "hit the nail"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EHit%20the%20...%20on%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ehead%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EHit%20the%20...%20on%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ehead%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-11",
@@ -7706,7 +7711,7 @@ export const DEFAULT_CATEGORIES = [
           "weather",
           "under the weather"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EUnder%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EUnder%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-12",
@@ -7715,7 +7720,7 @@ export const DEFAULT_CATEGORIES = [
           "beans",
           "spill the beans"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ESpill%20the%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ESpill%20the%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-13",
@@ -7724,7 +7729,7 @@ export const DEFAULT_CATEGORIES = [
           "bag",
           "cat out of the bag"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3ELet%20the%20cat%20out%20of%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ethe%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3ELet%20the%20cat%20out%20of%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ethe%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-14",
@@ -7733,7 +7738,7 @@ export const DEFAULT_CATEGORIES = [
           "disguise",
           "blessing in disguise"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EA%20blessing%20in%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EA%20blessing%20in%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-15",
@@ -7742,7 +7747,7 @@ export const DEFAULT_CATEGORIES = [
           "oil",
           "midnight oil"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EBurn%20the%20midnight%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EBurn%20the%20midnight%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-16",
@@ -7751,7 +7756,7 @@ export const DEFAULT_CATEGORIES = [
           "cat",
           "curiosity killed the cat"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2275%22%3ECuriosity%20killed%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ethe%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2275%22%3ECuriosity%20killed%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ethe%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-17",
@@ -7760,7 +7765,7 @@ export const DEFAULT_CATEGORIES = [
           "lining",
           "silver lining"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EEvery%20cloud%20has%20a%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Esilver%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EEvery%20cloud%20has%20a%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Esilver%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-18",
@@ -7769,7 +7774,7 @@ export const DEFAULT_CATEGORIES = [
           "gain",
           "no pain no gain"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ENo%20pain%2C%20no%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ENo%20pain%2C%20no%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-19",
@@ -7778,7 +7783,7 @@ export const DEFAULT_CATEGORIES = [
           "perfect",
           "practice makes perfect"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EPractice%20makes%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EPractice%20makes%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-20",
@@ -7787,7 +7792,7 @@ export const DEFAULT_CATEGORIES = [
           "flies",
           "time flies"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ETime%20...%20when%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eyou%E2%80%99re%20having%20fun%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ETime%20...%20when%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eyou%E2%80%99re%20having%20fun%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-21",
@@ -7796,7 +7801,7 @@ export const DEFAULT_CATEGORIES = [
           "tree",
           "wrong tree"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBarking%20up%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ewrong%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBarking%20up%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ewrong%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-22",
@@ -7805,7 +7810,7 @@ export const DEFAULT_CATEGORIES = [
           "dogs",
           "cats and dogs"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EIt%27s%20raining%20cats%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eand%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EIt's%20raining%20cats%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eand%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-23",
@@ -7814,7 +7819,7 @@ export const DEFAULT_CATEGORIES = [
           "words",
           "actions speak louder"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EActions%20speak%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Elouder%20than%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EActions%20speak%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Elouder%20than%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-24",
@@ -7823,7 +7828,7 @@ export const DEFAULT_CATEGORIES = [
           "ice",
           "break the ice"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBreak%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBreak%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-25",
@@ -7832,7 +7837,7 @@ export const DEFAULT_CATEGORIES = [
           "elephant",
           "elephant in the room"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20...%20in%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eroom%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20...%20in%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eroom%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-26",
@@ -7841,7 +7846,7 @@ export const DEFAULT_CATEGORIES = [
           "boat",
           "same boat"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EWe%20are%20all%20in%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Esame%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EWe%20are%20all%20in%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Esame%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-27",
@@ -7850,7 +7855,7 @@ export const DEFAULT_CATEGORIES = [
           "storm",
           "calm before the storm"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20calm%20before%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ethe%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20calm%20before%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ethe%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-28",
@@ -7859,7 +7864,7 @@ export const DEFAULT_CATEGORIES = [
           "mind",
           "out of sight out of mind"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EOut%20of%20sight%2C%20out%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eof%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EOut%20of%20sight%2C%20out%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eof%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-29",
@@ -7868,7 +7873,7 @@ export const DEFAULT_CATEGORIES = [
           "rome",
           "all roads lead to rome"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EAll%20roads%20lead%20to%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EAll%20roads%20lead%20to%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-30",
@@ -7877,43 +7882,44 @@ export const DEFAULT_CATEGORIES = [
           "day",
           "rome wasnt built in a day"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3ERome%20wasn%27t%20built%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ein%20a%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3ERome%20wasn't%20built%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ein%20a%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-31",
-        "name": "Beggars (Darowanemu koniowi...)",
+        "name": "Choosers (Darowanemu koniowi...)",
         "aliases": [
-          "choosers",
-          "beggars cant be choosers"
+                  "choosers",
+                  "beggars cant be choosers"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2275%22%3EBeggars%20can%27t%20be%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2275%22%3EBeggars%20can't%20be%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-32",
-        "name": "Birds (Ciągnie swój do swego)",
+        "name": "Feather (Ciągnie swój do swego)",
         "aliases": [
-          "feather",
-          "birds of a feather"
+                  "feather",
+                  "birds of a feather"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBirds%20of%20a%20...%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eflock%20together%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EBirds%20of%20a%20...%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eflock%20together%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-33",
-        "name": "Curiosity (Nie wtykaj nosa w nie swoje sprawy)",
+        "name": "Business (Nie wtykaj nosa w nie swoje sprawy)",
         "aliases": [
-          "business",
-          "mind your own business"
+                  "business",
+                  "mind your own business"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EMind%20your%20own%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EMind%20your%20own%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-34",
-        "name": "Spilt milk (Nie płacz nad rozlanym mlekiem)",
+        "name": "Milk (Nie płacz nad rozlanym mlekiem)",
         "aliases": [
-          "milk",
-          "spilt milk"
+                  "milk",
+                  "spilt milk",
+                  "dont cry over spilt milk"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EDon%27t%20cry%20over%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Espilt%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EDon't%20cry%20over%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Espilt%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-35",
@@ -7922,52 +7928,52 @@ export const DEFAULT_CATEGORIES = [
           "basket",
           "eggs in one basket"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EDon%27t%20put%20all%20your%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eeggs%20in%20one%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EDon't%20put%20all%20your%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eeggs%20in%20one%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-36",
-        "name": "Grass (Wszędzie dobrze, gdzie nas nie ma)",
+        "name": "Greener (Wszędzie dobrze, gdzie nas nie ma)",
         "aliases": [
-          "greener",
-          "grass is always greener"
+                  "greener",
+                  "grass is always greener"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20grass%20is%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ealways%20...%20on%20the%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20grass%20is%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ealways%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-37",
-        "name": "Apple (Jabłko dziennie trzyma lekarza z daleka)",
+        "name": "Doctor (Jabłko dziennie trzyma lekarza z daleka)",
         "aliases": [
-          "doctor",
-          "apple a day"
+                  "doctor",
+                  "keeps the doctor away"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EAn%20apple%20a%20day%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ekeeps%20the%20...%20away%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EAn%20apple%20a%20day%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ekeeps%20the%20...%20away%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-38",
-        "name": "Pen (Pióro silniejsze niż miecz)",
+        "name": "Sword (Pióro silniejsze niż miecz)",
         "aliases": [
-          "sword",
-          "pen is mightier"
+                  "sword",
+                  "pen is mightier than the sword"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20pen%20is%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Emightier%20than%20the%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EThe%20pen%20is%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Emightier%20than%20the%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-39",
-        "name": "Picture (Jeden obraz wart tysiąca słów)",
+        "name": "Words (Jeden obraz wart tysiąca słów)",
         "aliases": [
-          "words",
-          "thousand words"
+                  "words",
+                  "thousand words"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EA%20picture%20is%20worth%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ea%20thousand%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EA%20picture%20is%20worth%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ea%20thousand%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-40",
-        "name": "Two (Do tanga trzeba dwojga)",
+        "name": "Tango (Do tanga trzeba dwojga)",
         "aliases": [
-          "tango",
-          "takes two to tango"
+                  "tango",
+                  "it takes two to tango"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EIt%20takes%20two%20to%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EIt%20takes%20two%20to%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-41",
@@ -7976,43 +7982,43 @@ export const DEFAULT_CATEGORIES = [
           "gold",
           "glitters is not gold"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EAll%20that%20glitters%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eis%20not%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22358%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2258%22%3EAll%20that%20glitters%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22452%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Eis%20not%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-42",
-        "name": "Haste (Co nagle, to po diable)",
+        "name": "Waste (Co nagle, to po diable)",
         "aliases": [
-          "waste",
-          "haste makes waste"
+                  "waste",
+                  "haste makes waste"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EHaste%20makes%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EHaste%20makes%20...%3C%2Ftext%3E%0A%20%20%20%20%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-43",
-        "name": "Honesty (Uczciwość popłaca)",
+        "name": "Policy (Uczciwość popłaca)",
         "aliases": [
-          "policy",
-          "honesty is the best policy"
+                  "policy",
+                  "honesty is the best policy"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EHonesty%20is%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ebest%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3EHonesty%20is%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ebest%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-44",
-        "name": "Laughter (Śmiech to zdrowie)",
+        "name": "Medicine (Śmiech to zdrowie)",
         "aliases": [
-          "medicine",
-          "laughter is the best medicine"
+                  "medicine",
+                  "laughter is the best medicine"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ELaughter%20is%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ebest%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ELaughter%20is%20the%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3Ebest%20...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       },
       {
         "id": "ep-45",
-        "name": "Look (Nie mów hop, zanim nie przeskoczysz)",
+        "name": "Leap (Nie mów hop, zanim nie przeskoczysz)",
         "aliases": [
-          "leap",
-          "look before you leap"
+                  "leap",
+                  "look before you leap"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,data%3Aimage%2Fsvg%2Bxml%3Butf8%2Cdata%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url%28%23bg%29%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ELook%20before%20you%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20800%20800%22%20width%3D%22800%22%20height%3D%22800%22%3E%0A%20%20%20%20%3Cdefs%3E%0A%20%20%20%20%20%20%3CradialGradient%20id%3D%22bg%22%20cx%3D%2250%25%22%20cy%3D%2250%25%22%20r%3D%2270%25%22%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%0A%20%20%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23090f24%22%2F%3E%0A%20%20%20%20%20%20%3C%2FradialGradient%3E%0A%20%20%20%20%3C%2Fdefs%3E%0A%20%20%20%20%3Crect%20width%3D%22800%22%20height%3D%22800%22%20fill%3D%22url(%23bg)%22%2F%3E%0A%20%20%20%20%3Crect%20x%3D%2260%22%20y%3D%2265%22%20width%3D%22680%22%20height%3D%2258%22%20rx%3D%2229%22%20fill%3D%22%231e3a8a%22%20stroke%3D%22%2338bdf8%22%20stroke-opacity%3D%220.45%22%20stroke-width%3D%222%22%2F%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22102%22%20text-anchor%3D%22middle%22%20fill%3D%22%237dd3fc%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2228%22%20letter-spacing%3D%222%22%3EANGIELSKIE%20PRZYS%C5%81OWIE%20%2F%20IDIOM%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22354%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22900%22%20font-size%3D%2277%22%3ELook%20before%20you%3C%2Ftext%3E%0A%20%20%20%20%3Ctext%20x%3D%22400%22%20y%3D%22466%22%20text-anchor%3D%22middle%22%20fill%3D%22%23facc15%22%20font-family%3D%22system-ui%2C%20sans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2250%22%3E...%3C%2Ftext%3E%0A%20%20%3C%2Fsvg%3E"
       }
     ]
   },
@@ -14963,12 +14969,15 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20width%3D%22400%22%20height%3D%22400%22%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23ffffff%22%2F%3E%3Cg%20transform%3D%22translate%28200%2C210%29%22%3E%3Cpath%20d%3D%22M-45%2C-40%20C-45%2C-115%2045%2C-115%2045%2C-40%22%20fill%3D%22none%22%20stroke%3D%22%23ec4899%22%20stroke-width%3D%2216%22%2F%3E%3Cpolygon%20points%3D%22-85%2C-40%2085%2C-40%20100%2C85%20-100%2C85%22%20fill%3D%22%23ec4899%22%20rx%3D%2212%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
       },
       {
-        "id": "fash-loewe",
-        "name": "Loewe",
+        "id": "fash-armani",
+        "name": "Emporio Armani",
         "aliases": [
-          "loewe"
+          "armani",
+          "emporio armani",
+          "giorgio armani"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20width%3D%22400%22%20height%3D%22400%22%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23ffffff%22%2F%3E%3Cg%20transform%3D%22translate%28200%2C200%29%22%20fill%3D%22none%22%20stroke%3D%22%23111111%22%20stroke-width%3D%2214%22%3E%3Ccircle%20cx%3D%22-50%22%20cy%3D%22-50%22%20r%3D%2242%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%22-50%22%20r%3D%2242%22%2F%3E%3Ccircle%20cx%3D%22-50%22%20cy%3D%2250%22%20r%3D%2242%22%2F%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2242%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        "imageUrl": "/logos/fash-armani.png",
+        "revealedImageUrl": "/logos/fash-armani-full.png"
       },
       {
         "id": "fash-celine",
@@ -14994,7 +15003,8 @@ export const DEFAULT_CATEGORIES = [
           "givenchy",
           "żiwąszi"
         ],
-        "imageUrl": "/logos/fash-givenchy.png"
+        "imageUrl": "/logos/fash-givenchy.png",
+        "revealedImageUrl": "/logos/fash-givenchy-full.png"
       },
       {
         "id": "fash-balmain",
@@ -15045,12 +15055,14 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20width%3D%22400%22%20height%3D%22400%22%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23ffffff%22%2F%3E%3Cg%20transform%3D%22translate%28200%2C210%29%22%20fill%3D%22none%22%20stroke%3D%22%23111111%22%20stroke-width%3D%2214%22%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2210%22%20r%3D%2268%22%2F%3E%3Cellipse%20cx%3D%220%22%20cy%3D%2210%22%20rx%3D%22135%22%20ry%3D%2234%22%20transform%3D%22rotate%28-18%29%22%2F%3E%3Cline%20x1%3D%220%22%20y1%3D%22-58%22%20x2%3D%220%22%20y2%3D%22-115%22%2F%3E%3Cline%20x1%3D%22-28%22%20y1%3D%22-92%22%20x2%3D%2228%22%20y2%3D%22-92%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
       },
       {
-        "id": "fash-miumiu",
-        "name": "Miu Miu",
+        "id": "fash-lacoste",
+        "name": "Lacoste",
         "aliases": [
-          "miu miu"
+          "lacoste",
+          "lakost",
+          "krokodyl"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20width%3D%22400%22%20height%3D%22400%22%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23ffffff%22%2F%3E%3Cg%20transform%3D%22translate%28200%2C205%29%22%3E%3Crect%20x%3D%22-115%22%20y%3D%22-65%22%20width%3D%22230%22%20height%3D%22150%22%20rx%3D%2226%22%20fill%3D%22%23fbcfe8%22%20stroke%3D%22%23be185d%22%20stroke-width%3D%2210%22%2F%3E%3Cpath%20d%3D%22M-115%2C-20%20Q-60%2C20%200%2C-20%20T115%2C-20%20M-115%2C35%20Q-60%2C75%200%2C35%20T115%2C35%22%20fill%3D%22none%22%20stroke%3D%22%23be185d%22%20stroke-width%3D%227%22%2F%3E%3Cpath%20d%3D%22M-45%2C-65%20C-45%2C-120%2045%2C-120%2045%2C-65%22%20fill%3D%22none%22%20stroke%3D%22%23be185d%22%20stroke-width%3D%2212%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20width%3D%22400%22%20height%3D%22400%22%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23ffffff%22%2F%3E%3Cg%20transform%3D%22translate(200%2C205)%22%3E%3Cpath%20d%3D%22M-125%2C22%20C-95%2C35%20-45%2C42%2025%2C38%20C75%2C35%20115%2C20%20132%2C4%20C138%2C-2%20128%2C-12%20110%2C-12%20C88%2C-12%2072%2C-4%2052%2C-4%20C32%2C-4%2015%2C-22%20-15%2C-22%20C-45%2C-22%20-65%2C-8%20-85%2C-12%20C-102%2C-15%20-115%2C-35%20-128%2C-35%20C-138%2C-35%20-135%2C-12%20-118%2C2%20C-128%2C8%20-134%2C18%20-125%2C22%20Z%22%20fill%3D%22%23007a3d%22%2F%3E%3Cpath%20d%3D%22M98%2C-6%20L124%2C-6%20C128%2C-6%20128%2C-1%20122%2C1%20L96%2C2%20Z%22%20fill%3D%22%23ffffff%22%2F%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%22-10%22%20r%3D%224.5%22%20fill%3D%22%23ffffff%22%2F%3E%3Ccircle%20cx%3D%2273%22%20cy%3D%22-10%22%20r%3D%222%22%20fill%3D%22%23111111%22%2F%3E%3Cpath%20d%3D%22M-45%2C-18%20L-38%2C-27%20L-30%2C-18%20M-25%2C-20%20L-17%2C-29%20L-9%2C-20%20M-4%2C-20%20L4%2C-29%20L12%2C-20%20M17%2C-16%20L24%2C-24%20L31%2C-14%22%20fill%3D%22none%22%20stroke%3D%22%23007a3d%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M-65%2C36%20L-72%2C56%20L-56%2C56%20M35%2C34%20L42%2C56%20L58%2C56%22%20fill%3D%22none%22%20stroke%3D%22%23007a3d%22%20stroke-width%3D%229%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M-95%2C18%20C-55%2C28%2015%2C30%2065%2C24%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M102%2C-2%20L120%2C-2%22%20stroke%3D%22%23dc2626%22%20stroke-width%3D%224.5%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
       },
       {
         "id": "fash-schiaparelli",
@@ -15125,13 +15137,13 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20width%3D%22400%22%20height%3D%22400%22%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23ffffff%22%2F%3E%3Cg%20transform%3D%22translate%28200%2C215%29%22%3E%3Cpath%20d%3D%22M0%2C105%20C-120%2C25%20-135%2C-85%20-55%2C-105%20C-15%2C-115%200%2C-75%200%2C-75%20C0%2C-75%2015%2C-115%2055%2C-105%20C135%2C-85%20120%2C25%200%2C105%20Z%22%20fill%3D%22%23dc2626%22%2F%3E%3Cellipse%20cx%3D%22-38%22%20cy%3D%22-35%22%20rx%3D%2222%22%20ry%3D%2228%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23111111%22%20stroke-width%3D%225%22%2F%3E%3Cellipse%20cx%3D%2238%22%20cy%3D%22-35%22%20rx%3D%2222%22%20ry%3D%2228%22%20fill%3D%22%23ffffff%22%20stroke%3D%22%23111111%22%20stroke-width%3D%225%22%2F%3E%3Ccircle%20cx%3D%22-35%22%20cy%3D%22-32%22%20r%3D%2210%22%20fill%3D%22%23111111%22%2F%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%22-32%22%20r%3D%2210%22%20fill%3D%22%23111111%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
       },
       {
-        "id": "fash-cartier",
-        "name": "Cartier",
+        "id": "fash-fredperry",
+        "name": "Fred Perry",
         "aliases": [
-          "cartier",
-          "kartie"
+          "fred perry"
         ],
-        "imageUrl": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20400%22%20width%3D%22400%22%20height%3D%22400%22%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20fill%3D%22%23ffffff%22%2F%3E%3Cg%20transform%3D%22translate%28200%2C200%29%22%20fill%3D%22none%22%20stroke%3D%22%23d4af37%22%20stroke-width%3D%2218%22%3E%3Cellipse%20cx%3D%220%22%20cy%3D%220%22%20rx%3D%22125%22%20ry%3D%2290%22%2F%3E%3Ccircle%20cx%3D%22-75%22%20cy%3D%220%22%20r%3D%2214%22%20fill%3D%22%23d4af37%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2275%22%20cy%3D%220%22%20r%3D%2214%22%20fill%3D%22%23d4af37%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%220%22%20cy%3D%22-60%22%20r%3D%2214%22%20fill%3D%22%23d4af37%22%20stroke%3D%22none%22%2F%3E%3Ccircle%20cx%3D%220%22%20cy%3D%2260%22%20r%3D%2214%22%20fill%3D%22%23d4af37%22%20stroke%3D%22none%22%2F%3E%3Cline%20x1%3D%22-84%22%20y1%3D%220%22%20x2%3D%22-66%22%20y2%3D%220%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%2F%3E%3Cline%20x1%3D%2266%22%20y1%3D%220%22%20x2%3D%2284%22%20y2%3D%220%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%224%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E"
+        "imageUrl": "/logos/fash-fredperry.jpg",
+        "revealedImageUrl": "/logos/fash-fredperry-full.jpg"
       },
       {
         "id": "fash-calvinklein",
@@ -20572,6 +20584,850 @@ export const DEFAULT_CATEGORIES = [
         "name": "Pelargonia",
         "categoryId": "flowers_plants",
         "imageUrl": "/media/0a674e12c45d.jpg"
+      }
+    ]
+  },
+  {
+    "id": "world_landmarks",
+    "name": "Zabytki świata",
+    "emoji": "🏛️",
+    "items": [
+      {
+        "id": "lm-7cd061ca168d",
+        "name": "Wieża Eiffla",
+        "aliases": [
+          "wieza eiffla",
+          "eiffel tower"
+        ],
+        "imageUrl": "/media/7cd061ca168d.jpg"
+      },
+      {
+        "id": "lm-9f7151158900",
+        "name": "Koloseum",
+        "aliases": [
+          "koloseum",
+          "colosseum"
+        ],
+        "imageUrl": "/media/9f7151158900.jpg"
+      },
+      {
+        "id": "lm-8f765a527639",
+        "name": "Tadż Mahal",
+        "aliases": [
+          "tadz mahal",
+          "taj mahal"
+        ],
+        "imageUrl": "/media/8f765a527639.jpg"
+      },
+      {
+        "id": "lm-5515846dfdbd",
+        "name": "Machu Picchu",
+        "aliases": [
+          "machu picchu"
+        ],
+        "imageUrl": "/media/5515846dfdbd.jpg"
+      },
+      {
+        "id": "lm-7f790165f824",
+        "name": "Statua Wolności",
+        "aliases": [
+          "statua wolnosci",
+          "statue of liberty"
+        ],
+        "imageUrl": "/media/7f790165f824.jpg"
+      },
+      {
+        "id": "lm-622d449ca639",
+        "name": "Wielki Mur Chiński",
+        "aliases": [
+          "wielki mur chinski",
+          "great wall"
+        ],
+        "imageUrl": "/media/622d449ca639.jpg"
+      },
+      {
+        "id": "lm-45755a98b376",
+        "name": "Piramidy w Gizie",
+        "aliases": [
+          "piramidy w gizie",
+          "piramidy"
+        ],
+        "imageUrl": "/media/45755a98b376.jpg"
+      },
+      {
+        "id": "lm-528310d23d10",
+        "name": "Petra",
+        "aliases": [
+          "petra"
+        ],
+        "imageUrl": "/media/528310d23d10.jpg"
+      },
+      {
+        "id": "lm-16179407d98b",
+        "name": "Angkor Wat",
+        "aliases": [
+          "angkor wat"
+        ],
+        "imageUrl": "/media/16179407d98b.jpg"
+      },
+      {
+        "id": "lm-13c614f73609",
+        "name": "Sagrada Família",
+        "aliases": [
+          "sagrada familia"
+        ],
+        "imageUrl": "/media/13c614f73609.jpg"
+      },
+      {
+        "id": "lm-b5e5a6dac82a",
+        "name": "Akropol (Partenon)",
+        "aliases": [
+          "akropol",
+          "partenon"
+        ],
+        "imageUrl": "/media/b5e5a6dac82a.jpg"
+      },
+      {
+        "id": "lm-45c6dfbaacec",
+        "name": "Big Ben (Elizabeth Tower)",
+        "aliases": [
+          "big ben"
+        ],
+        "imageUrl": "/media/45c6dfbaacec.jpg"
+      },
+      {
+        "id": "lm-08c2bfe28257",
+        "name": "Opera w Sydney",
+        "aliases": [
+          "opera w sydney",
+          "sydney opera house"
+        ],
+        "imageUrl": "/media/08c2bfe28257.jpg"
+      },
+      {
+        "id": "lm-4c983e579238",
+        "name": "Chrystus Odkupiciel (Rio)",
+        "aliases": [
+          "chrystus odkupiciel",
+          "rio"
+        ],
+        "imageUrl": "/media/4c983e579238.jpg"
+      },
+      {
+        "id": "lm-e0ffa9a98320",
+        "name": "Stonehenge",
+        "aliases": [
+          "stonehenge"
+        ],
+        "imageUrl": "/media/e0ffa9a98320.jpg"
+      },
+      {
+        "id": "lm-32df30aaa4af",
+        "name": "Hagia Sophia",
+        "aliases": [
+          "hagia sophia"
+        ],
+        "imageUrl": "/media/32df30aaa4af.jpg"
+      },
+      {
+        "id": "lm-875d9278eeba",
+        "name": "Burdż Chalifa",
+        "aliases": [
+          "burdz chalifa",
+          "burj khalifa"
+        ],
+        "imageUrl": "/media/875d9278eeba.jpg"
+      },
+      {
+        "id": "lm-5c76e22613b3",
+        "name": "Mount Rushmore",
+        "aliases": [
+          "mount rushmore"
+        ],
+        "imageUrl": "/media/5c76e22613b3.jpg"
+      },
+      {
+        "id": "lm-ab75a6231ea8",
+        "name": "Zamek Neuschwanstein",
+        "aliases": [
+          "neuschwanstein"
+        ],
+        "imageUrl": "/media/ab75a6231ea8.jpg"
+      },
+      {
+        "id": "lm-aaa148f431c6",
+        "name": "Alhambra",
+        "aliases": [
+          "alhambra"
+        ],
+        "imageUrl": "/media/aaa148f431c6.jpg"
+      },
+      {
+        "id": "lm-2915d6c27291",
+        "name": "Luwr",
+        "aliases": [
+          "luwr",
+          "louvre"
+        ],
+        "imageUrl": "/media/2915d6c27291.jpg"
+      },
+      {
+        "id": "lm-4b3c399468f9",
+        "name": "Katedra Notre-Dame",
+        "aliases": [
+          "notre dame",
+          "katedra notre dame"
+        ],
+        "imageUrl": "/media/4b3c399468f9.jpg"
+      },
+      {
+        "id": "lm-45f8302c645f",
+        "name": "Krzywa Wieża w Pizie",
+        "aliases": [
+          "krzywa wieza w pizie",
+          "piza"
+        ],
+        "imageUrl": "/media/45f8302c645f.jpg"
+      },
+      {
+        "id": "lm-567a537de64a",
+        "name": "Brama Brandenburska",
+        "aliases": [
+          "brama brandenburska"
+        ],
+        "imageUrl": "/media/567a537de64a.jpg"
+      },
+      {
+        "id": "lm-35256253e5e9",
+        "name": "Most Golden Gate",
+        "aliases": [
+          "golden gate"
+        ],
+        "imageUrl": "/media/35256253e5e9.jpg"
+      },
+      {
+        "id": "lm-44c84c5e1314",
+        "name": "Tower Bridge",
+        "aliases": [
+          "tower bridge"
+        ],
+        "imageUrl": "/media/44c84c5e1314.jpg"
+      },
+      {
+        "id": "lm-0a6f48de4398",
+        "name": "Cerkiew Wasyla Błogosławionego",
+        "aliases": [
+          "cerkiew wasyla",
+          "kreml"
+        ],
+        "imageUrl": "/media/0a6f48de4398.jpg"
+      },
+      {
+        "id": "lm-b5b9d04b5890",
+        "name": "Moai (Wyspa Wielkanocna)",
+        "aliases": [
+          "moai",
+          "wyspa wielkanocna"
+        ],
+        "imageUrl": "/media/b5b9d04b5890.jpg"
+      },
+      {
+        "id": "lm-4b204f2365d9",
+        "name": "Chichén Itzá",
+        "aliases": [
+          "chichen itza"
+        ],
+        "imageUrl": "/media/4b204f2365d9.jpg"
+      },
+      {
+        "id": "lm-640a2a39572e",
+        "name": "Fontanna di Trevi",
+        "aliases": [
+          "fontanna di trevi",
+          "trevi"
+        ],
+        "imageUrl": "/media/640a2a39572e.jpg"
+      },
+      {
+        "id": "lm-ebb0cfae1976",
+        "name": "Bazylika św. Piotra",
+        "aliases": [
+          "bazylika sw piotra"
+        ],
+        "imageUrl": "/media/ebb0cfae1976.jpg"
+      },
+      {
+        "id": "lm-75dc3afdfb7b",
+        "name": "Pałac w Wersalu",
+        "aliases": [
+          "wersal",
+          "versailles"
+        ],
+        "imageUrl": "/media/75dc3afdfb7b.jpg"
+      },
+      {
+        "id": "lm-6cbfb73eb206",
+        "name": "Łuk Triumfalny w Paryżu",
+        "aliases": [
+          "luk triumfalny"
+        ],
+        "imageUrl": "/media/6cbfb73eb206.jpg"
+      },
+      {
+        "id": "lm-f585c929e528",
+        "name": "Most Karola w Pradze",
+        "aliases": [
+          "most karola"
+        ],
+        "imageUrl": "/media/f585c929e528.jpg"
+      },
+      {
+        "id": "lm-f5e28aaf7de3",
+        "name": "Zamek w Malborku",
+        "aliases": [
+          "zamek w malborku",
+          "malbork"
+        ],
+        "imageUrl": "/media/f5e28aaf7de3.jpg"
+      },
+      {
+        "id": "lm-1e8c263eae64",
+        "name": "Zamek Himeji",
+        "aliases": [
+          "himeji",
+          "zamek himeji"
+        ],
+        "imageUrl": "/media/1e8c263eae64.jpg"
+      }
+    ]
+  },
+  {
+    "id": "street_food",
+    "name": "Street food",
+    "emoji": "🌮",
+    "items": [
+      {
+        "id": "sf-fab270bdc3fd",
+        "name": "Taco",
+        "aliases": [
+          "taco",
+          "tacos"
+        ],
+        "imageUrl": "/media/fab270bdc3fd.jpg"
+      },
+      {
+        "id": "sf-862738a8f724",
+        "name": "Burrito",
+        "aliases": [
+          "burrito"
+        ],
+        "imageUrl": "/media/862738a8f724.jpg"
+      },
+      {
+        "id": "sf-3c1d995aec4c",
+        "name": "Kebab (Döner)",
+        "aliases": [
+          "kebab",
+          "doner"
+        ],
+        "imageUrl": "/media/3c1d995aec4c.jpg"
+      },
+      {
+        "id": "sf-fcc488a13bb5",
+        "name": "Hot dog",
+        "aliases": [
+          "hot dog",
+          "hotdog"
+        ],
+        "imageUrl": "/media/fcc488a13bb5.png"
+      },
+      {
+        "id": "sf-3b06fa3b3115",
+        "name": "Ramen",
+        "aliases": [
+          "ramen"
+        ],
+        "imageUrl": "/media/3b06fa3b3115.jpg"
+      },
+      {
+        "id": "sf-990621afcd5b",
+        "name": "Pad Thai",
+        "aliases": [
+          "pad thai"
+        ],
+        "imageUrl": "/media/990621afcd5b.jpg"
+      },
+      {
+        "id": "sf-1df33546d16d",
+        "name": "Bánh mì",
+        "aliases": [
+          "banh mi"
+        ],
+        "imageUrl": "/media/1df33546d16d.png"
+      },
+      {
+        "id": "sf-34fddf983143",
+        "name": "Phở",
+        "aliases": [
+          "pho"
+        ],
+        "imageUrl": "/media/34fddf983143.jpg"
+      },
+      {
+        "id": "sf-cbb6c88466bb",
+        "name": "Takoyaki",
+        "aliases": [
+          "takoyaki"
+        ],
+        "imageUrl": "/media/cbb6c88466bb.jpg"
+      },
+      {
+        "id": "sf-1d0a102d3850",
+        "name": "Okonomiyaki",
+        "aliases": [
+          "okonomiyaki"
+        ],
+        "imageUrl": "/media/1d0a102d3850.jpg"
+      },
+      {
+        "id": "sf-2c12ff1c8c67",
+        "name": "Falafel",
+        "aliases": [
+          "falafel"
+        ],
+        "imageUrl": "/media/2c12ff1c8c67.jpg"
+      },
+      {
+        "id": "sf-6bcfffc434ea",
+        "name": "Gyros",
+        "aliases": [
+          "gyros"
+        ],
+        "imageUrl": "/media/6bcfffc434ea.jpg"
+      },
+      {
+        "id": "sf-36c13ffe72cf",
+        "name": "Empanada",
+        "aliases": [
+          "empanada"
+        ],
+        "imageUrl": "/media/36c13ffe72cf.jpg"
+      },
+      {
+        "id": "sf-9f4fd51e9155",
+        "name": "Churros",
+        "aliases": [
+          "churros",
+          "churro"
+        ],
+        "imageUrl": "/media/9f4fd51e9155.jpg"
+      },
+      {
+        "id": "sf-7c82902327b9",
+        "name": "Prezel (Precel)",
+        "aliases": [
+          "precel",
+          "pretzel"
+        ],
+        "imageUrl": "/media/7c82902327b9.jpg"
+      },
+      {
+        "id": "sf-3b9461452223",
+        "name": "Fish and chips",
+        "aliases": [
+          "fish and chips"
+        ],
+        "imageUrl": "/media/3b9461452223.jpg"
+      },
+      {
+        "id": "sf-5c3a57abff11",
+        "name": "Poutine",
+        "aliases": [
+          "poutine"
+        ],
+        "imageUrl": "/media/5c3a57abff11.jpg"
+      },
+      {
+        "id": "sf-ff33547e7b30",
+        "name": "Currywurst",
+        "aliases": [
+          "currywurst"
+        ],
+        "imageUrl": "/media/ff33547e7b30.jpg"
+      },
+      {
+        "id": "sf-4f4a05848d60",
+        "name": "Zapiekanka",
+        "aliases": [
+          "zapiekanka"
+        ],
+        "imageUrl": "/media/4f4a05848d60.jpg"
+      },
+      {
+        "id": "sf-f97d4eaeb075",
+        "name": "Oscypek",
+        "aliases": [
+          "oscypek"
+        ],
+        "imageUrl": "/media/f97d4eaeb075.jpg"
+      },
+      {
+        "id": "sf-bed331550d1e",
+        "name": "Obwarzanek krakowski",
+        "aliases": [
+          "obwarzanek"
+        ],
+        "imageUrl": "/media/bed331550d1e.jpg"
+      },
+      {
+        "id": "sf-4c49b48c3923",
+        "name": "Langosz",
+        "aliases": [
+          "langosz",
+          "langos"
+        ],
+        "imageUrl": "/media/4c49b48c3923.jpg"
+      },
+      {
+        "id": "sf-a69bd9942d9d",
+        "name": "Gofry",
+        "aliases": [
+          "gofry",
+          "gofr",
+          "waffle"
+        ],
+        "imageUrl": "/media/a69bd9942d9d.jpg"
+      },
+      {
+        "id": "sf-995e695f5606",
+        "name": "Corn dog",
+        "aliases": [
+          "corn dog",
+          "corndog"
+        ],
+        "imageUrl": "/media/995e695f5606.jpg"
+      },
+      {
+        "id": "sf-764dc496b21a",
+        "name": "Samosa",
+        "aliases": [
+          "samosa"
+        ],
+        "imageUrl": "/media/764dc496b21a.jpg"
+      },
+      {
+        "id": "sf-7b5152693c7b",
+        "name": "Pani puri",
+        "aliases": [
+          "pani puri",
+          "panipuri"
+        ],
+        "imageUrl": "/media/7b5152693c7b.jpg"
+      },
+      {
+        "id": "sf-6444c0512f55",
+        "name": "Satay",
+        "aliases": [
+          "satay"
+        ],
+        "imageUrl": "/media/6444c0512f55.jpg"
+      },
+      {
+        "id": "sf-fb938cafc2a6",
+        "name": "Burek",
+        "aliases": [
+          "burek",
+          "borek"
+        ],
+        "imageUrl": "/media/fb938cafc2a6.png"
+      },
+      {
+        "id": "sf-b3c505bab5ac",
+        "name": "Chaczapuri",
+        "aliases": [
+          "chaczapuri",
+          "khachapuri"
+        ],
+        "imageUrl": "/media/b3c505bab5ac.jpg"
+      },
+      {
+        "id": "sf-047afd92bc7c",
+        "name": "Arancini",
+        "aliases": [
+          "arancini"
+        ],
+        "imageUrl": "/media/047afd92bc7c.jpg"
+      },
+      {
+        "id": "sf-beec2cb2f258",
+        "name": "Bubble tea",
+        "aliases": [
+          "bubble tea",
+          "boba"
+        ],
+        "imageUrl": "/media/beec2cb2f258.png"
+      },
+      {
+        "id": "sf-ac88e386cbb7",
+        "name": "Tteokbokki",
+        "aliases": [
+          "tteokbokki"
+        ],
+        "imageUrl": "/media/ac88e386cbb7.jpg"
+      },
+      {
+        "id": "sf-f18633411bd6",
+        "name": "Gua bao",
+        "aliases": [
+          "gua bao",
+          "bao"
+        ],
+        "imageUrl": "/media/f18633411bd6.jpg"
+      },
+      {
+        "id": "sf-757128070262",
+        "name": "Onigiri",
+        "aliases": [
+          "onigiri"
+        ],
+        "imageUrl": "/media/757128070262.jpg"
+      },
+      {
+        "id": "sf-899438c456f9",
+        "name": "Crepes (Naleśniki)",
+        "aliases": [
+          "crepes",
+          "nalesniki"
+        ],
+        "imageUrl": "/media/899438c456f9.jpg"
+      },
+      {
+        "id": "sf-974f8d5d1f1f",
+        "name": "Shawarma",
+        "aliases": [
+          "shawarma",
+          "szoarma"
+        ],
+        "imageUrl": "/media/974f8d5d1f1f.jpg"
+      }
+    ]
+  },
+  {
+    "id": "gta",
+    "name": "GTA (Grand Theft Auto)",
+    "emoji": "🚗",
+    "items": [
+      {
+        "id": "gta-4b0a76fb240a",
+        "name": "Carl \"CJ\" Johnson",
+        "aliases": [
+          "cj",
+          "carl johnson"
+        ],
+        "imageUrl": "/media/4b0a76fb240a.png"
+      },
+      {
+        "id": "gta-d4dfc273e633",
+        "name": "Tommy Vercetti",
+        "aliases": [
+          "tommy vercetti"
+        ],
+        "imageUrl": "/media/d4dfc273e633.jpg"
+      },
+      {
+        "id": "gta-ae7669770433",
+        "name": "Niko Bellic",
+        "aliases": [
+          "niko bellic"
+        ],
+        "imageUrl": "/media/ae7669770433.png"
+      },
+      {
+        "id": "gta-62463737ce42",
+        "name": "Michael De Santa",
+        "aliases": [
+          "michael de santa",
+          "michael"
+        ],
+        "imageUrl": "/media/62463737ce42.png"
+      },
+      {
+        "id": "gta-b30e46060096",
+        "name": "Franklin Clinton",
+        "aliases": [
+          "franklin clinton",
+          "franklin"
+        ],
+        "imageUrl": "/media/b30e46060096.png"
+      },
+      {
+        "id": "gta-a94553d2520f",
+        "name": "Trevor Philips",
+        "aliases": [
+          "trevor philips",
+          "trevor"
+        ],
+        "imageUrl": "/media/a94553d2520f.png"
+      },
+      {
+        "id": "gta-d6ecc753c15b",
+        "name": "Big Smoke",
+        "aliases": [
+          "big smoke",
+          "melvin harris"
+        ],
+        "imageUrl": "/media/d6ecc753c15b.jpg"
+      },
+      {
+        "id": "gta-b883f35e234c",
+        "name": "Ryder",
+        "aliases": [
+          "ryder",
+          "lance wilson"
+        ],
+        "imageUrl": "/media/b883f35e234c.png"
+      },
+      {
+        "id": "gta-079a680bd089",
+        "name": "Sweet Johnson",
+        "aliases": [
+          "sweet",
+          "sweet johnson"
+        ],
+        "imageUrl": "/media/079a680bd089.png"
+      },
+      {
+        "id": "gta-2542fa456310",
+        "name": "Claude (GTA III)",
+        "aliases": [
+          "claude"
+        ],
+        "imageUrl": "/media/2542fa456310.png"
+      },
+      {
+        "id": "gta-0f59a239aa9d",
+        "name": "Roman Bellic",
+        "aliases": [
+          "roman bellic"
+        ],
+        "imageUrl": "/media/0f59a239aa9d.jpg"
+      },
+      {
+        "id": "gta-4df1f35e4127",
+        "name": "Lester Crest",
+        "aliases": [
+          "lester crest",
+          "lester"
+        ],
+        "imageUrl": "/media/4df1f35e4127.png"
+      },
+      {
+        "id": "gta-16b683bdfc10",
+        "name": "Lamar Davis",
+        "aliases": [
+          "lamar davis",
+          "lamar"
+        ],
+        "imageUrl": "/media/16b683bdfc10.png"
+      },
+      {
+        "id": "gta-e963fc2f5385",
+        "name": "Chop",
+        "aliases": [
+          "chop"
+        ],
+        "imageUrl": "/media/e963fc2f5385.png"
+      },
+      {
+        "id": "gta-801d8ccf64d0",
+        "name": "Lance Vance",
+        "aliases": [
+          "lance vance"
+        ],
+        "imageUrl": "/media/801d8ccf64d0.jpg"
+      },
+      {
+        "id": "gta-20474a092950",
+        "name": "Tenpenny (Oficer Tenpenny)",
+        "aliases": [
+          "tenpenny",
+          "frank tenpenny"
+        ],
+        "imageUrl": "/media/20474a092950.png"
+      },
+      {
+        "id": "gta-4bb7c8bb89af",
+        "name": "Lucia (GTA VI)",
+        "aliases": [
+          "lucia"
+        ],
+        "imageUrl": "/media/4bb7c8bb89af.png"
+      },
+      {
+        "id": "gta-82e7adfb3658",
+        "name": "Los Santos",
+        "aliases": [
+          "los santos"
+        ],
+        "imageUrl": "/media/82e7adfb3658.jpg"
+      },
+      {
+        "id": "gta-d7e021c7cfb7",
+        "name": "Vice City",
+        "aliases": [
+          "vice city"
+        ],
+        "imageUrl": "/media/d7e021c7cfb7.png"
+      },
+      {
+        "id": "gta-7edaca41661c",
+        "name": "Liberty City",
+        "aliases": [
+          "liberty city"
+        ],
+        "imageUrl": "/media/7edaca41661c.jpg"
+      },
+      {
+        "id": "gta-49ef4364d5ba",
+        "name": "Los Santos Customs",
+        "aliases": [
+          "los santos customs",
+          "lsc"
+        ],
+        "imageUrl": "/media/49ef4364d5ba.png"
+      },
+      {
+        "id": "gta-b41a5e620c01",
+        "name": "Maze Bank",
+        "aliases": [
+          "maze bank"
+        ],
+        "imageUrl": "/media/b41a5e620c01.png"
+      },
+      {
+        "id": "gta-0320eac810bc",
+        "name": "Oppressor Mk II",
+        "aliases": [
+          "oppressor mk ii",
+          "oppressor"
+        ],
+        "imageUrl": "/media/0320eac810bc.png"
+      },
+      {
+        "id": "gta-482797fd8745",
+        "name": "Infernus",
+        "aliases": [
+          "infernus"
+        ],
+        "imageUrl": "/media/482797fd8745.png"
+      },
+      {
+        "id": "gta-31cc97e8369b",
+        "name": "Hydra",
+        "aliases": [
+          "hydra"
+        ],
+        "imageUrl": "/media/31cc97e8369b.png"
       }
     ]
   }
