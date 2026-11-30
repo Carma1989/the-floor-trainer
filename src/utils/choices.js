@@ -117,6 +117,7 @@ const PEOPLE_CATEGORY_IDS = new Set([
   'denmark',
   'hunger_games',
   'friends',
+  'hollywood_actors',
 ]);
 
 const FEMALE_FIRST_EXCEPTIONS = new Set([

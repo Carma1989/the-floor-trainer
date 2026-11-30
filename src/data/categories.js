@@ -22655,6 +22655,413 @@ export const DEFAULT_CATEGORIES = [
               "imageUrl": "/media/684cc71656a4.jpg"
       }
     ]
+  },
+  {
+    "id": "hollywood_actors",
+    "name": "Aktorzy Hollywood",
+    "emoji": "🎬",
+    "items": [
+      {
+        "id": "hw-dc73efa875a6",
+        "name": "Leonardo DiCaprio",
+        "aliases": [
+          "leonardo dicaprio"
+        ],
+        "imageUrl": "/media/dc73efa875a6.jpg"
+      },
+      {
+        "id": "hw-3ac01ff987bc",
+        "name": "Brad Pitt",
+        "aliases": [
+          "brad pitt"
+        ],
+        "imageUrl": "/media/3ac01ff987bc.jpg"
+      },
+      {
+        "id": "hw-91e66078dc92",
+        "name": "Tom Cruise",
+        "aliases": [
+          "tom cruise"
+        ],
+        "imageUrl": "/media/91e66078dc92.jpg"
+      },
+      {
+        "id": "hw-f27f9e5bbb2b",
+        "name": "Johnny Depp",
+        "aliases": [
+          "johnny depp"
+        ],
+        "imageUrl": "/media/f27f9e5bbb2b.jpg"
+      },
+      {
+        "id": "hw-7f112a7fe986",
+        "name": "Robert Downey Jr.",
+        "aliases": [
+          "robert downey jr"
+        ],
+        "imageUrl": "/media/7f112a7fe986.jpg"
+      },
+      {
+        "id": "hw-7f6d3398b317",
+        "name": "Keanu Reeves",
+        "aliases": [
+          "keanu reeves"
+        ],
+        "imageUrl": "/media/7f6d3398b317.jpg"
+      },
+      {
+        "id": "hw-a89ee1260b58",
+        "name": "Tom Hanks",
+        "aliases": [
+          "tom hanks"
+        ],
+        "imageUrl": "/media/a89ee1260b58.jpg"
+      },
+      {
+        "id": "hw-8df467d5ff8a",
+        "name": "Morgan Freeman",
+        "aliases": [
+          "morgan freeman"
+        ],
+        "imageUrl": "/media/8df467d5ff8a.jpg"
+      },
+      {
+        "id": "hw-c982bf7bee96",
+        "name": "Denzel Washington",
+        "aliases": [
+          "denzel washington"
+        ],
+        "imageUrl": "/media/c982bf7bee96.jpg"
+      },
+      {
+        "id": "hw-ce5a8e08bf6e",
+        "name": "Will Smith",
+        "aliases": [
+          "will smith"
+        ],
+        "imageUrl": "/media/ce5a8e08bf6e.jpg"
+      },
+      {
+        "id": "hw-df7e271a624a",
+        "name": "Dwayne Johnson",
+        "aliases": [
+          "dwayne johnson"
+        ],
+        "imageUrl": "/media/df7e271a624a.jpg"
+      },
+      {
+        "id": "hw-345a3daaddc6",
+        "name": "Ryan Reynolds",
+        "aliases": [
+          "ryan reynolds"
+        ],
+        "imageUrl": "/media/345a3daaddc6.jpg"
+      },
+      {
+        "id": "hw-45a2ebb56d9c",
+        "name": "Ryan Gosling",
+        "aliases": [
+          "ryan gosling"
+        ],
+        "imageUrl": "/media/45a2ebb56d9c.jpg"
+      },
+      {
+        "id": "hw-cb5fe60f63f5",
+        "name": "Christian Bale",
+        "aliases": [
+          "christian bale"
+        ],
+        "imageUrl": "/media/cb5fe60f63f5.jpg"
+      },
+      {
+        "id": "hw-d63406caedcf",
+        "name": "Matt Damon",
+        "aliases": [
+          "matt damon"
+        ],
+        "imageUrl": "/media/d63406caedcf.jpg"
+      },
+      {
+        "id": "hw-2b7e95ee077f",
+        "name": "Ben Affleck",
+        "aliases": [
+          "ben affleck"
+        ],
+        "imageUrl": "/media/2b7e95ee077f.jpg"
+      },
+      {
+        "id": "hw-700e2a54c777",
+        "name": "George Clooney",
+        "aliases": [
+          "george clooney"
+        ],
+        "imageUrl": "/media/700e2a54c777.jpg"
+      },
+      {
+        "id": "hw-e6f7f14ff66b",
+        "name": "Hugh Jackman",
+        "aliases": [
+          "hugh jackman"
+        ],
+        "imageUrl": "/media/e6f7f14ff66b.jpg"
+      },
+      {
+        "id": "hw-eb47aa14682c",
+        "name": "Chris Hemsworth",
+        "aliases": [
+          "chris hemsworth"
+        ],
+        "imageUrl": "/media/eb47aa14682c.jpg"
+      },
+      {
+        "id": "hw-46f9e5759b07",
+        "name": "Samuel L. Jackson",
+        "aliases": [
+          "samuel l jackson"
+        ],
+        "imageUrl": "/media/46f9e5759b07.jpg"
+      },
+      {
+        "id": "hw-b8ab27485e01",
+        "name": "Al Pacino",
+        "aliases": [
+          "al pacino"
+        ],
+        "imageUrl": "/media/b8ab27485e01.jpg"
+      },
+      {
+        "id": "hw-8215d01fa0c0",
+        "name": "Robert De Niro",
+        "aliases": [
+          "robert de niro"
+        ],
+        "imageUrl": "/media/8215d01fa0c0.jpg"
+      },
+      {
+        "id": "hw-ca28da183cee",
+        "name": "Anthony Hopkins",
+        "aliases": [
+          "anthony hopkins"
+        ],
+        "imageUrl": "/media/ca28da183cee.jpg"
+      },
+      {
+        "id": "hw-8864fe4d087f",
+        "name": "Harrison Ford",
+        "aliases": [
+          "harrison ford"
+        ],
+        "imageUrl": "/media/8864fe4d087f.jpg"
+      },
+      {
+        "id": "hw-d928f3317100",
+        "name": "Arnold Schwarzenegger",
+        "aliases": [
+          "arnold schwarzenegger"
+        ],
+        "imageUrl": "/media/d928f3317100.jpg"
+      },
+      {
+        "id": "hw-8c6b8d87d5e4",
+        "name": "Sylvester Stallone",
+        "aliases": [
+          "sylvester stallone"
+        ],
+        "imageUrl": "/media/8c6b8d87d5e4.jpg"
+      },
+      {
+        "id": "hw-5b55dbc0c4ce",
+        "name": "Nicolas Cage",
+        "aliases": [
+          "nicolas cage"
+        ],
+        "imageUrl": "/media/5b55dbc0c4ce.jpg"
+      },
+      {
+        "id": "hw-d5e4f5e375e2",
+        "name": "Jim Carrey",
+        "aliases": [
+          "jim carrey"
+        ],
+        "imageUrl": "/media/d5e4f5e375e2.jpg"
+      },
+      {
+        "id": "hw-f601e3dcd50a",
+        "name": "Joaquin Phoenix",
+        "aliases": [
+          "joaquin phoenix"
+        ],
+        "imageUrl": "/media/f601e3dcd50a.jpg"
+      },
+      {
+        "id": "hw-61bd79cc72dd",
+        "name": "Cillian Murphy",
+        "aliases": [
+          "cillian murphy"
+        ],
+        "imageUrl": "/media/61bd79cc72dd.jpg"
+      },
+      {
+        "id": "hw-4d2217b864e5",
+        "name": "Pedro Pascal",
+        "aliases": [
+          "pedro pascal"
+        ],
+        "imageUrl": "/media/4d2217b864e5.jpg"
+      },
+      {
+        "id": "hw-6acab7ca9b8a",
+        "name": "Timothée Chalamet",
+        "aliases": [
+          "timothee chalamet"
+        ],
+        "imageUrl": "/media/6acab7ca9b8a.jpg"
+      },
+      {
+        "id": "hw-f0c6e3d2cf29",
+        "name": "Meryl Streep",
+        "aliases": [
+          "meryl streep"
+        ],
+        "imageUrl": "/media/f0c6e3d2cf29.jpg"
+      },
+      {
+        "id": "hw-f9486a2a5558",
+        "name": "Scarlett Johansson",
+        "aliases": [
+          "scarlett johansson"
+        ],
+        "imageUrl": "/media/f9486a2a5558.jpg"
+      },
+      {
+        "id": "hw-8726a1e405eb",
+        "name": "Margot Robbie",
+        "aliases": [
+          "margot robbie"
+        ],
+        "imageUrl": "/media/8726a1e405eb.jpg"
+      },
+      {
+        "id": "hw-9f4d2989c4a0",
+        "name": "Angelina Jolie",
+        "aliases": [
+          "angelina jolie"
+        ],
+        "imageUrl": "/media/9f4d2989c4a0.jpg"
+      },
+      {
+        "id": "hw-e3f6dae9332b",
+        "name": "Jennifer Aniston",
+        "aliases": [
+          "jennifer aniston"
+        ],
+        "imageUrl": "/media/e3f6dae9332b.jpg"
+      },
+      {
+        "id": "hw-08ec415bec4a",
+        "name": "Julia Roberts",
+        "aliases": [
+          "julia roberts"
+        ],
+        "imageUrl": "/media/08ec415bec4a.jpg"
+      },
+      {
+        "id": "hw-7020fb3059e4",
+        "name": "Sandra Bullock",
+        "aliases": [
+          "sandra bullock"
+        ],
+        "imageUrl": "/media/7020fb3059e4.jpg"
+      },
+      {
+        "id": "hw-55218e222ef1",
+        "name": "Natalie Portman",
+        "aliases": [
+          "natalie portman"
+        ],
+        "imageUrl": "/media/55218e222ef1.jpg"
+      },
+      {
+        "id": "hw-d8766f473f9f",
+        "name": "Anne Hathaway",
+        "aliases": [
+          "anne hathaway"
+        ],
+        "imageUrl": "/media/d8766f473f9f.jpg"
+      },
+      {
+        "id": "hw-a4f0221643ba",
+        "name": "Emma Stone",
+        "aliases": [
+          "emma stone"
+        ],
+        "imageUrl": "/media/a4f0221643ba.jpg"
+      },
+      {
+        "id": "hw-b539f33c738d",
+        "name": "Jennifer Lawrence",
+        "aliases": [
+          "jennifer lawrence"
+        ],
+        "imageUrl": "/media/b539f33c738d.jpg"
+      },
+      {
+        "id": "hw-a4e4fc080be2",
+        "name": "Nicole Kidman",
+        "aliases": [
+          "nicole kidman"
+        ],
+        "imageUrl": "/media/a4e4fc080be2.jpg"
+      },
+      {
+        "id": "hw-ba497221c326",
+        "name": "Charlize Theron",
+        "aliases": [
+          "charlize theron"
+        ],
+        "imageUrl": "/media/ba497221c326.jpg"
+      },
+      {
+        "id": "hw-7946223f1f42",
+        "name": "Zendaya",
+        "aliases": [
+          "zendaya"
+        ],
+        "imageUrl": "/media/7946223f1f42.jpg"
+      },
+      {
+        "id": "hw-e98867791c67",
+        "name": "Florence Pugh",
+        "aliases": [
+          "florence pugh"
+        ],
+        "imageUrl": "/media/e98867791c67.jpg"
+      },
+      {
+        "id": "hw-6b19cd81a282",
+        "name": "Kate Winslet",
+        "aliases": [
+          "kate winslet"
+        ],
+        "imageUrl": "/media/6b19cd81a282.jpg"
+      },
+      {
+        "id": "hw-aef30308aad8",
+        "name": "Salma Hayek",
+        "aliases": [
+          "salma hayek"
+        ],
+        "imageUrl": "/media/aef30308aad8.jpg"
+      },
+      {
+        "id": "hw-fd1c49b01bcd",
+        "name": "Chris Evans",
+        "aliases": [
+          "chris evans"
+        ],
+        "imageUrl": "/media/fd1c49b01bcd.jpg"
+      }
+    ]
   }
 ];
 
