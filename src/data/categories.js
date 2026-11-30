@@ -21430,6 +21430,517 @@ export const DEFAULT_CATEGORIES = [
         "imageUrl": "/media/31cc97e8369b.png"
       }
     ]
+  },
+  {
+    "id": "hunger_games",
+    "name": "Igrzyska śmierci",
+    "emoji": "🏹",
+    "items": [
+      {
+        "id": "hg-a5b22d21553d",
+        "name": "Katniss Everdeen",
+        "aliases": [
+          "katniss",
+          "katniss everdeen"
+        ],
+        "imageUrl": "/media/a5b22d21553d.jpg"
+      },
+      {
+        "id": "hg-4c5d253f1d95",
+        "name": "Peeta Mellark",
+        "aliases": [
+          "peeta",
+          "peeta mellark"
+        ],
+        "imageUrl": "/media/4c5d253f1d95.jpg"
+      },
+      {
+        "id": "hg-cda7d91f1645",
+        "name": "Gale Hawthorne",
+        "aliases": [
+          "gale",
+          "gale hawthorne"
+        ],
+        "imageUrl": "/media/cda7d91f1645.jpg"
+      },
+      {
+        "id": "hg-13ccfd2a0073",
+        "name": "Haymitch Abernathy",
+        "aliases": [
+          "haymitch"
+        ],
+        "imageUrl": "/media/13ccfd2a0073.png"
+      },
+      {
+        "id": "hg-7c89e3b9cd4e",
+        "name": "Effie Trinket",
+        "aliases": [
+          "effie",
+          "effie trinket"
+        ],
+        "imageUrl": "/media/7c89e3b9cd4e.jpg"
+      },
+      {
+        "id": "hg-688dd724ddce",
+        "name": "Prezydent Snow",
+        "aliases": [
+          "snow",
+          "coriolanus snow",
+          "prezydent snow"
+        ],
+        "imageUrl": "/media/688dd724ddce.jpg"
+      },
+      {
+        "id": "hg-c196aa58cba5",
+        "name": "Cinna",
+        "aliases": [
+          "cinna"
+        ],
+        "imageUrl": "/media/c196aa58cba5.jpg"
+      },
+      {
+        "id": "hg-f321d199ef25",
+        "name": "Primrose Everdeen",
+        "aliases": [
+          "prim",
+          "primrose"
+        ],
+        "imageUrl": "/media/f321d199ef25.jpg"
+      },
+      {
+        "id": "hg-24db9a1e1b13",
+        "name": "Rue",
+        "aliases": [
+          "rue"
+        ],
+        "imageUrl": "/media/24db9a1e1b13.jpg"
+      },
+      {
+        "id": "hg-9ea5219bcf78",
+        "name": "Cato",
+        "aliases": [
+          "cato"
+        ],
+        "imageUrl": "/media/9ea5219bcf78.png"
+      },
+      {
+        "id": "hg-cde2f63d4d2c",
+        "name": "Clove",
+        "aliases": [
+          "clove"
+        ],
+        "imageUrl": "/media/cde2f63d4d2c.jpg"
+      },
+      {
+        "id": "hg-e0006daf281f",
+        "name": "Finnick Odair",
+        "aliases": [
+          "finnick",
+          "finnick odair"
+        ],
+        "imageUrl": "/media/e0006daf281f.jpg"
+      },
+      {
+        "id": "hg-14b98519f071",
+        "name": "Johanna Mason",
+        "aliases": [
+          "johanna",
+          "johanna mason"
+        ],
+        "imageUrl": "/media/14b98519f071.jpg"
+      },
+      {
+        "id": "hg-bc7bc4e2030e",
+        "name": "Beetee Latier",
+        "aliases": [
+          "beetee"
+        ],
+        "imageUrl": "/media/bc7bc4e2030e.jpg"
+      },
+      {
+        "id": "hg-d657cc0a7aa7",
+        "name": "Wiress",
+        "aliases": [
+          "wiress"
+        ],
+        "imageUrl": "/media/d657cc0a7aa7.jpg"
+      },
+      {
+        "id": "hg-eece7b49ac76",
+        "name": "Alma Coin",
+        "aliases": [
+          "coin",
+          "alma coin"
+        ],
+        "imageUrl": "/media/eece7b49ac76.jpg"
+      },
+      {
+        "id": "hg-882b77e5a46e",
+        "name": "Plutarch Heavensbee",
+        "aliases": [
+          "plutarch"
+        ],
+        "imageUrl": "/media/882b77e5a46e.jpg"
+      },
+      {
+        "id": "hg-d953d75d6dcf",
+        "name": "Caesar Flickerman",
+        "aliases": [
+          "caesar flickerman"
+        ],
+        "imageUrl": "/media/d953d75d6dcf.jpg"
+      },
+      {
+        "id": "hg-ddfb2c1f877d",
+        "name": "Seneca Crane",
+        "aliases": [
+          "seneca crane"
+        ],
+        "imageUrl": "/media/ddfb2c1f877d.jpg"
+      },
+      {
+        "id": "hg-dd48a48ff15b",
+        "name": "Foxface",
+        "aliases": [
+          "foxface"
+        ],
+        "imageUrl": "/media/dd48a48ff15b.jpg"
+      },
+      {
+        "id": "hg-5a35d2e4025c",
+        "name": "Thresh",
+        "aliases": [
+          "thresh"
+        ],
+        "imageUrl": "/media/5a35d2e4025c.png"
+      },
+      {
+        "id": "hg-fe2e08bde11f",
+        "name": "Mags Flanagan",
+        "aliases": [
+          "mags"
+        ],
+        "imageUrl": "/media/fe2e08bde11f.jpg"
+      },
+      {
+        "id": "hg-e774cb457d01",
+        "name": "Annie Cresta",
+        "aliases": [
+          "annie cresta"
+        ],
+        "imageUrl": "/media/e774cb457d01.jpg"
+      },
+      {
+        "id": "hg-2ffc9618260d",
+        "name": "Glimmer",
+        "aliases": [
+          "glimmer"
+        ],
+        "imageUrl": "/media/2ffc9618260d.jpg"
+      },
+      {
+        "id": "hg-9f13d4213ff7",
+        "name": "Marvel",
+        "aliases": [
+          "marvel"
+        ],
+        "imageUrl": "/media/9f13d4213ff7.png"
+      },
+      {
+        "id": "hg-1c527c465bc2",
+        "name": "Lucy Gray Baird",
+        "aliases": [
+          "lucy gray",
+          "lucy gray baird"
+        ],
+        "imageUrl": "/media/1c527c465bc2.jpg"
+      },
+      {
+        "id": "hg-930f57b6c76d",
+        "name": "Sejanus Plinth",
+        "aliases": [
+          "sejanus"
+        ],
+        "imageUrl": "/media/930f57b6c76d.jpg"
+      },
+      {
+        "id": "hg-b60750be927a",
+        "name": "Tigris",
+        "aliases": [
+          "tigris"
+        ],
+        "imageUrl": "/media/b60750be927a.png"
+      }
+    ]
+  },
+  {
+    "id": "friends",
+    "name": "Friends",
+    "emoji": "☕",
+    "items": [
+      {
+        "id": "fr-246a694e00c9",
+        "name": "Rachel Green",
+        "aliases": [
+          "rachel",
+          "rachel green"
+        ],
+        "imageUrl": "/media/246a694e00c9.jpg"
+      },
+      {
+        "id": "fr-2d68cd95f1f4",
+        "name": "Monica Geller",
+        "aliases": [
+          "monica",
+          "monica geller"
+        ],
+        "imageUrl": "/media/2d68cd95f1f4.png"
+      },
+      {
+        "id": "fr-b209c942ee6c",
+        "name": "Phoebe Buffay",
+        "aliases": [
+          "phoebe",
+          "phoebe buffay"
+        ],
+        "imageUrl": "/media/b209c942ee6c.png"
+      },
+      {
+        "id": "fr-0fdeaa830f40",
+        "name": "Joey Tribbiani",
+        "aliases": [
+          "joey",
+          "joey tribbiani"
+        ],
+        "imageUrl": "/media/0fdeaa830f40.png"
+      },
+      {
+        "id": "fr-10f97fe96177",
+        "name": "Chandler Bing",
+        "aliases": [
+          "chandler",
+          "chandler bing"
+        ],
+        "imageUrl": "/media/10f97fe96177.png"
+      },
+      {
+        "id": "fr-50bbe63f4a90",
+        "name": "Ross Geller",
+        "aliases": [
+          "ross",
+          "ross geller"
+        ],
+        "imageUrl": "/media/50bbe63f4a90.jpg"
+      },
+      {
+        "id": "fr-8ba17e1121bb",
+        "name": "Gunther",
+        "aliases": [
+          "gunther"
+        ],
+        "imageUrl": "/media/8ba17e1121bb.png"
+      },
+      {
+        "id": "fr-fd031530ca71",
+        "name": "Janice Litman",
+        "aliases": [
+          "janice",
+          "oh my god"
+        ],
+        "imageUrl": "/media/fd031530ca71.jpg"
+      },
+      {
+        "id": "fr-a8e929078d44",
+        "name": "Richard Burke",
+        "aliases": [
+          "richard",
+          "richard burke"
+        ],
+        "imageUrl": "/media/a8e929078d44.jpg"
+      },
+      {
+        "id": "fr-99a49385c3fd",
+        "name": "Mike Hannigan",
+        "aliases": [
+          "mike",
+          "mike hannigan"
+        ],
+        "imageUrl": "/media/99a49385c3fd.jpg"
+      },
+      {
+        "id": "fr-748bbf0aaaf2",
+        "name": "Carol Willick",
+        "aliases": [
+          "carol",
+          "carol willick"
+        ],
+        "imageUrl": "/media/748bbf0aaaf2.jpg"
+      },
+      {
+        "id": "fr-cecd2a1670ee",
+        "name": "Susan Bunch",
+        "aliases": [
+          "susan",
+          "susan bunch"
+        ],
+        "imageUrl": "/media/cecd2a1670ee.jpg"
+      },
+      {
+        "id": "fr-b7a604a964e0",
+        "name": "Ben Geller",
+        "aliases": [
+          "ben",
+          "ben geller"
+        ],
+        "imageUrl": "/media/b7a604a964e0.png"
+      },
+      {
+        "id": "fr-84001501ef51",
+        "name": "Emma Geller-Green",
+        "aliases": [
+          "emma"
+        ],
+        "imageUrl": "/media/84001501ef51.jpg"
+      },
+      {
+        "id": "fr-6c1f181070f0",
+        "name": "Jack Geller",
+        "aliases": [
+          "jack geller"
+        ],
+        "imageUrl": "/media/6c1f181070f0.jpg"
+      },
+      {
+        "id": "fr-8f774cbb9325",
+        "name": "Judy Geller",
+        "aliases": [
+          "judy geller"
+        ],
+        "imageUrl": "/media/8f774cbb9325.jpg"
+      },
+      {
+        "id": "fr-8037eabc0c9f",
+        "name": "Ursula Buffay",
+        "aliases": [
+          "ursula"
+        ],
+        "imageUrl": "/media/8037eabc0c9f.png"
+      },
+      {
+        "id": "fr-b52211b10a23",
+        "name": "Frank Buffay Jr.",
+        "aliases": [
+          "frank buffay"
+        ],
+        "imageUrl": "/media/b52211b10a23.png"
+      },
+      {
+        "id": "fr-6a6117775744",
+        "name": "Pan Heckles",
+        "aliases": [
+          "heckles",
+          "mr heckles"
+        ],
+        "imageUrl": "/media/6a6117775744.jpg"
+      },
+      {
+        "id": "fr-ae6530982b89",
+        "name": "Marcel",
+        "aliases": [
+          "marcel"
+        ],
+        "imageUrl": "/media/ae6530982b89.jpg"
+      },
+      {
+        "id": "fr-0172118c96b8",
+        "name": "Central Perk",
+        "aliases": [
+          "central perk"
+        ],
+        "imageUrl": "/media/0172118c96b8.jpg"
+      },
+      {
+        "id": "fr-9498283b8f36",
+        "name": "Emily Waltham",
+        "aliases": [
+          "emily",
+          "emily waltham"
+        ],
+        "imageUrl": "/media/9498283b8f36.jpg"
+      },
+      {
+        "id": "fr-38134e8b13c1",
+        "name": "Paul Stevens",
+        "aliases": [
+          "paul stevens"
+        ],
+        "imageUrl": "/media/38134e8b13c1.png"
+      },
+      {
+        "id": "fr-3f9c27130229",
+        "name": "Pete Becker",
+        "aliases": [
+          "pete becker"
+        ],
+        "imageUrl": "/media/3f9c27130229.jpg"
+      },
+      {
+        "id": "fr-b05c60c37dc4",
+        "name": "Tag Jones",
+        "aliases": [
+          "tag jones"
+        ],
+        "imageUrl": "/media/b05c60c37dc4.jpg"
+      },
+      {
+        "id": "fr-114f20576abd",
+        "name": "Mona",
+        "aliases": [
+          "mona"
+        ],
+        "imageUrl": "/media/114f20576abd.png"
+      },
+      {
+        "id": "fr-b1fdeb151959",
+        "name": "Charlie Wheeler",
+        "aliases": [
+          "charlie wheeler"
+        ],
+        "imageUrl": "/media/b1fdeb151959.png"
+      },
+      {
+        "id": "fr-c9517df5a555",
+        "name": "Kathy",
+        "aliases": [
+          "kathy"
+        ],
+        "imageUrl": "/media/c9517df5a555.png"
+      },
+      {
+        "id": "fr-159a24636231",
+        "name": "David (Naukowiec)",
+        "aliases": [
+          "david"
+        ],
+        "imageUrl": "/media/159a24636231.png"
+      },
+      {
+        "id": "fr-9fe7814640cf",
+        "name": "Jill Green",
+        "aliases": [
+          "jill green"
+        ],
+        "imageUrl": "/media/9fe7814640cf.jpg"
+      },
+      {
+        "id": "fr-d442c0608393",
+        "name": "Amy Green",
+        "aliases": [
+          "amy green"
+        ],
+        "imageUrl": "/media/d442c0608393.jpg"
+      }
+    ]
   }
 ];
 
