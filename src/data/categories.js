@@ -2062,6 +2062,15 @@ export const DEFAULT_CATEGORIES = [
         "name": "Kot lykoi",
         "aliases": [],
         "imageUrl": "/media/3dbb23d3cbdd.jpg"
+      },
+      {
+              "id": "cat-c2f341162d84",
+              "name": "Kot orientalny krótkowłosy",
+              "aliases": [
+                      "kot orientalny",
+                      "oriental shorthair"
+              ],
+              "imageUrl": "/media/c2f341162d84.jpg"
       }
     ]
   },
@@ -20854,6 +20863,124 @@ export const DEFAULT_CATEGORIES = [
           "zamek himeji"
         ],
         "imageUrl": "/media/1e8c263eae64.jpg"
+      },
+      {
+              "id": "lm-8985bd32d7bb",
+              "name": "Pałac Buckingham",
+              "aliases": [
+                      "palac buckingham",
+                      "buckingham"
+              ],
+              "imageUrl": "/media/8985bd32d7bb.jpg"
+      },
+      {
+              "id": "lm-125c6013f025",
+              "name": "Błękitny Meczet (Stambuł)",
+              "aliases": [
+                      "blekitny meczet"
+              ],
+              "imageUrl": "/media/125c6013f025.jpg"
+      },
+      {
+              "id": "lm-3c3055fa1768",
+              "name": "Pałac Potala (Tybet)",
+              "aliases": [
+                      "potala",
+                      "palac potala"
+              ],
+              "imageUrl": "/media/3c3055fa1768.jpg"
+      },
+      {
+              "id": "lm-2a21c3d984d6",
+              "name": "Fushimi Inari (Kioto)",
+              "aliases": [
+                      "fushimi inari"
+              ],
+              "imageUrl": "/media/2a21c3d984d6.jpg"
+      },
+      {
+              "id": "lm-77aea34bc8c5",
+              "name": "Zamek Edynburski",
+              "aliases": [
+                      "zamek edynburski",
+                      "edinburgh castle"
+              ],
+              "imageUrl": "/media/77aea34bc8c5.jpg"
+      },
+      {
+              "id": "lm-8d9e7d14d1ab",
+              "name": "Katedra w Kolonii",
+              "aliases": [
+                      "katedra w kolonii"
+              ],
+              "imageUrl": "/media/8d9e7d14d1ab.jpg"
+      },
+      {
+              "id": "lm-205898adb8d0",
+              "name": "Zamek Królewski na Wawelu",
+              "aliases": [
+                      "wawel",
+                      "zamek na wawelu"
+              ],
+              "imageUrl": "/media/205898adb8d0.jpg"
+      },
+      {
+              "id": "lm-e5aad1b8a741",
+              "name": "Pałac Kultury i Nauki",
+              "aliases": [
+                      "pkin",
+                      "palac kultury"
+              ],
+              "imageUrl": "/media/e5aad1b8a741.jpg"
+      },
+      {
+              "id": "lm-d1ff73e58fd7",
+              "name": "Brama Indii (Mumbaj)",
+              "aliases": [
+                      "brama indii"
+              ],
+              "imageUrl": "/media/d1ff73e58fd7.jpg"
+      },
+      {
+              "id": "lm-d45df05bfe99",
+              "name": "Empire State Building",
+              "aliases": [
+                      "empire state building"
+              ],
+              "imageUrl": "/media/d45df05bfe99.jpg"
+      },
+      {
+              "id": "lm-f73d8e49abd4",
+              "name": "Most Brookliński",
+              "aliases": [
+                      "most brooklinski",
+                      "brooklyn bridge"
+              ],
+              "imageUrl": "/media/f73d8e49abd4.jpg"
+      },
+      {
+              "id": "lm-6c62baf359d1",
+              "name": "Katedra św. Szczepana (Wiedeń)",
+              "aliases": [
+                      "katedra sw szczepana"
+              ],
+              "imageUrl": "/media/6c62baf359d1.jpg"
+      },
+      {
+              "id": "lm-faef44f1f344",
+              "name": "Panteon (Rzym)",
+              "aliases": [
+                      "panteon"
+              ],
+              "imageUrl": "/media/faef44f1f344.jpg"
+      },
+      {
+              "id": "lm-95217c4e093d",
+              "name": "Pałac Schönbrunn",
+              "aliases": [
+                      "schonbrunn"
+              ],
+              "imageUrl": "/media/95217c4e093d.jpg"
       }
     ]
   },
@@ -21165,6 +21292,113 @@ export const DEFAULT_CATEGORIES = [
           "szoarma"
         ],
         "imageUrl": "/media/974f8d5d1f1f.jpg"
+      },
+      {
+              "id": "sf-dcf1b2388f1b",
+              "name": "Pizza (kawałek)",
+              "aliases": [
+                      "pizza"
+              ],
+              "imageUrl": "/media/dcf1b2388f1b.jpg"
+      },
+      {
+              "id": "sf-70906eedcc6c",
+              "name": "Burger",
+              "aliases": [
+                      "burger",
+                      "hamburger"
+              ],
+              "imageUrl": "/media/70906eedcc6c.jpg"
+      },
+      {
+              "id": "sf-ede5982b3745",
+              "name": "Pierogi",
+              "aliases": [
+                      "pierogi"
+              ],
+              "imageUrl": "/media/ede5982b3745.jpg"
+      },
+      {
+              "id": "sf-c91d46678d07",
+              "name": "Croissant",
+              "aliases": [
+                      "croissant"
+              ],
+              "imageUrl": "/media/c91d46678d07.jpg"
+      },
+      {
+              "id": "sf-cc0af27972eb",
+              "name": "Bagel (Bajgiel)",
+              "aliases": [
+                      "bagel",
+                      "bajgiel"
+              ],
+              "imageUrl": "/media/cc0af27972eb.jpg"
+      },
+      {
+              "id": "sf-b69fcbc51720",
+              "name": "Gelato (Lody włoskie)",
+              "aliases": [
+                      "gelato",
+                      "lody"
+              ],
+              "imageUrl": "/media/b69fcbc51720.jpg"
+      },
+      {
+              "id": "sf-134a2bd84fa9",
+              "name": "Arepa",
+              "aliases": [
+                      "arepa"
+              ],
+              "imageUrl": "/media/134a2bd84fa9.jpg"
+      },
+      {
+              "id": "sf-55eeae54ae4d",
+              "name": "Dim sum",
+              "aliases": [
+                      "dim sum"
+              ],
+              "imageUrl": "/media/55eeae54ae4d.jpg"
+      },
+      {
+              "id": "sf-8fab3c38e2a9",
+              "name": "Bibimbap",
+              "aliases": [
+                      "bibimbap"
+              ],
+              "imageUrl": "/media/8fab3c38e2a9.jpg"
+      },
+      {
+              "id": "sf-c4532cffbd7d",
+              "name": "Nasi goreng",
+              "aliases": [
+                      "nasi goreng"
+              ],
+              "imageUrl": "/media/c4532cffbd7d.jpg"
+      },
+      {
+              "id": "sf-4ae4caf01421",
+              "name": "Quesadilla",
+              "aliases": [
+                      "quesadilla"
+              ],
+              "imageUrl": "/media/4ae4caf01421.jpg"
+      },
+      {
+              "id": "sf-6fb44dd8af95",
+              "name": "Nachos",
+              "aliases": [
+                      "nachos"
+              ],
+              "imageUrl": "/media/6fb44dd8af95.jpg"
+      },
+      {
+              "id": "sf-3911992ac055",
+              "name": "Fishcake / Oden",
+              "aliases": [
+                      "oden"
+              ],
+              "imageUrl": "/media/3911992ac055.jpg"
       }
     ]
   },
@@ -21384,6 +21618,193 @@ export const DEFAULT_CATEGORIES = [
           "hydra"
         ],
         "imageUrl": "/media/31cc97e8369b.png"
+      },
+      {
+              "id": "gta-3fba1fe13635",
+              "name": "Cesar Vialpando",
+              "aliases": [
+                      "cesar",
+                      "cesar vialpando"
+              ],
+              "imageUrl": "/media/3fba1fe13635.jpg"
+      },
+      {
+              "id": "gta-c0732b225b91",
+              "name": "Kendl Johnson",
+              "aliases": [
+                      "kendl"
+              ],
+              "imageUrl": "/media/c0732b225b91.png"
+      },
+      {
+              "id": "gta-879ee4f4af1d",
+              "name": "Wu Zi Mu (Woozie)",
+              "aliases": [
+                      "woozie",
+                      "wu zi mu"
+              ],
+              "imageUrl": "/media/879ee4f4af1d.jpg"
+      },
+      {
+              "id": "gta-b3742047997c",
+              "name": "Catalina",
+              "aliases": [
+                      "catalina"
+              ],
+              "imageUrl": "/media/b3742047997c.png"
+      },
+      {
+              "id": "gta-0564ecf26ee3",
+              "name": "The Truth",
+              "aliases": [
+                      "the truth"
+              ],
+              "imageUrl": "/media/0564ecf26ee3.jpg"
+      },
+      {
+              "id": "gta-b094ef4f04a7",
+              "name": "Ken Rosenberg",
+              "aliases": [
+                      "ken rosenberg"
+              ],
+              "imageUrl": "/media/b094ef4f04a7.jpg"
+      },
+      {
+              "id": "gta-47ff0679b85f",
+              "name": "Sonny Forelli",
+              "aliases": [
+                      "sonny forelli"
+              ],
+              "imageUrl": "/media/47ff0679b85f.jpg"
+      },
+      {
+              "id": "gta-107b581879bd",
+              "name": "Ricardo Diaz",
+              "aliases": [
+                      "ricardo diaz"
+              ],
+              "imageUrl": "/media/107b581879bd.jpg"
+      },
+      {
+              "id": "gta-68cfaedc2cc6",
+              "name": "Toni Cipriani",
+              "aliases": [
+                      "toni cipriani"
+              ],
+              "imageUrl": "/media/68cfaedc2cc6.png"
+      },
+      {
+              "id": "gta-732983749c8a",
+              "name": "Salvatore Leone",
+              "aliases": [
+                      "salvatore leone"
+              ],
+              "imageUrl": "/media/732983749c8a.jpg"
+      },
+      {
+              "id": "gta-85b28b093ed1",
+              "name": "Brucie Kibbutz",
+              "aliases": [
+                      "brucie"
+              ],
+              "imageUrl": "/media/85b28b093ed1.png"
+      },
+      {
+              "id": "gta-2086f8b46f1a",
+              "name": "Little Jacob",
+              "aliases": [
+                      "little jacob"
+              ],
+              "imageUrl": "/media/2086f8b46f1a.png"
+      },
+      {
+              "id": "gta-927a185cca28",
+              "name": "Packie McReary",
+              "aliases": [
+                      "packie",
+                      "patrick mcreary"
+              ],
+              "imageUrl": "/media/927a185cca28.png"
+      },
+      {
+              "id": "gta-530ab2fa3299",
+              "name": "Amanda De Santa",
+              "aliases": [
+                      "amanda"
+              ],
+              "imageUrl": "/media/530ab2fa3299.png"
+      },
+      {
+              "id": "gta-626c55bf7dad",
+              "name": "Jimmy De Santa",
+              "aliases": [
+                      "jimmy"
+              ],
+              "imageUrl": "/media/626c55bf7dad.jpg"
+      },
+      {
+              "id": "gta-516afd200173",
+              "name": "Tracey De Santa",
+              "aliases": [
+                      "tracey"
+              ],
+              "imageUrl": "/media/516afd200173.png"
+      },
+      {
+              "id": "gta-e633e06440c8",
+              "name": "Dave Norton",
+              "aliases": [
+                      "dave norton"
+              ],
+              "imageUrl": "/media/e633e06440c8.jpg"
+      },
+      {
+              "id": "gta-79ca6187f572",
+              "name": "Devin Weston",
+              "aliases": [
+                      "devin weston"
+              ],
+              "imageUrl": "/media/79ca6187f572.jpg"
+      },
+      {
+              "id": "gta-5dd5884f584a",
+              "name": "Steve Haines",
+              "aliases": [
+                      "steve haines"
+              ],
+              "imageUrl": "/media/5dd5884f584a.png"
+      },
+      {
+              "id": "gta-bc7b1c22e9d8",
+              "name": "Pavel (Cayo Perico)",
+              "aliases": [
+                      "pavel"
+              ],
+              "imageUrl": "/media/bc7b1c22e9d8.png"
+      },
+      {
+              "id": "gta-6aff791cb818",
+              "name": "Adder (Samochód)",
+              "aliases": [
+                      "adder"
+              ],
+              "imageUrl": "/media/6aff791cb818.png"
+      },
+      {
+              "id": "gta-c5983a66abe3",
+              "name": "Zentorno (Samochód)",
+              "aliases": [
+                      "zentorno"
+              ],
+              "imageUrl": "/media/c5983a66abe3.png"
+      },
+      {
+              "id": "gta-1adc57e72b0b",
+              "name": "Deluxo (Samochód)",
+              "aliases": [
+                      "deluxo"
+              ],
+              "imageUrl": "/media/1adc57e72b0b.png"
       }
     ]
   },
@@ -21626,6 +22047,190 @@ export const DEFAULT_CATEGORIES = [
           "tigris"
         ],
         "imageUrl": "/media/b60750be927a.png"
+      },
+      {
+              "id": "hg-c327a42e378a",
+              "name": "Boggs",
+              "aliases": [
+                      "boggs"
+              ],
+              "imageUrl": "/media/c327a42e378a.jpg"
+      },
+      {
+              "id": "hg-08ba79ebc0e3",
+              "name": "Pollux",
+              "aliases": [
+                      "pollux"
+              ],
+              "imageUrl": "/media/08ba79ebc0e3.jpg"
+      },
+      {
+              "id": "hg-fe8eaedf65ab",
+              "name": "Castor",
+              "aliases": [
+                      "castor"
+              ],
+              "imageUrl": "/media/fe8eaedf65ab.jpg"
+      },
+      {
+              "id": "hg-92a561dcb93d",
+              "name": "Cressida",
+              "aliases": [
+                      "cressida"
+              ],
+              "imageUrl": "/media/92a561dcb93d.jpg"
+      },
+      {
+              "id": "hg-dd4676d3d170",
+              "name": "Messalla",
+              "aliases": [
+                      "messalla"
+              ],
+              "imageUrl": "/media/dd4676d3d170.jpg"
+      },
+      {
+              "id": "hg-be3d5889c285",
+              "name": "Cashmere",
+              "aliases": [
+                      "cashmere"
+              ],
+              "imageUrl": "/media/be3d5889c285.jpg"
+      },
+      {
+              "id": "hg-b0fafe642c0a",
+              "name": "Gloss",
+              "aliases": [
+                      "gloss"
+              ],
+              "imageUrl": "/media/b0fafe642c0a.jpg"
+      },
+      {
+              "id": "hg-e266de19190e",
+              "name": "Brutus",
+              "aliases": [
+                      "brutus"
+              ],
+              "imageUrl": "/media/e266de19190e.jpg"
+      },
+      {
+              "id": "hg-3d5c3e85dd22",
+              "name": "Enobaria",
+              "aliases": [
+                      "enobaria"
+              ],
+              "imageUrl": "/media/3d5c3e85dd22.jpg"
+      },
+      {
+              "id": "hg-e55a85cda8d5",
+              "name": "Chaff",
+              "aliases": [
+                      "chaff"
+              ],
+              "imageUrl": "/media/e55a85cda8d5.jpg"
+      },
+      {
+              "id": "hg-7ae6caa9b743",
+              "name": "Seeder",
+              "aliases": [
+                      "seeder"
+              ],
+              "imageUrl": "/media/7ae6caa9b743.jpg"
+      },
+      {
+              "id": "hg-dcdcd7756064",
+              "name": "Blight",
+              "aliases": [
+                      "blight"
+              ],
+              "imageUrl": "/media/dcdcd7756064.jpg"
+      },
+      {
+              "id": "hg-30c43b5f05ef",
+              "name": "Paylor (Komendant Paylor)",
+              "aliases": [
+                      "paylor"
+              ],
+              "imageUrl": "/media/30c43b5f05ef.png"
+      },
+      {
+              "id": "hg-1047c0c8a021",
+              "name": "Lyme",
+              "aliases": [
+                      "lyme"
+              ],
+              "imageUrl": "/media/1047c0c8a021.jpg"
+      },
+      {
+              "id": "hg-5892f4720dd7",
+              "name": "Madge Undersee",
+              "aliases": [
+                      "madge"
+              ],
+              "imageUrl": "/media/5892f4720dd7.jpg"
+      },
+      {
+              "id": "hg-5cc397a169ec",
+              "name": "Greasy Sae",
+              "aliases": [
+                      "greasy sae"
+              ],
+              "imageUrl": "/media/5cc397a169ec.jpg"
+      },
+      {
+              "id": "hg-ef3329b053fd",
+              "name": "Buttercup (Kot)",
+              "aliases": [
+                      "buttercup"
+              ],
+              "imageUrl": "/media/ef3329b053fd.png"
+      },
+      {
+              "id": "hg-5334361d9ee3",
+              "name": "Lady (Koza)",
+              "aliases": [
+                      "lady"
+              ],
+              "imageUrl": "/media/5334361d9ee3.jpg"
+      },
+      {
+              "id": "hg-2ec0077b84a7",
+              "name": "Portia",
+              "aliases": [
+                      "portia"
+              ],
+              "imageUrl": "/media/2ec0077b84a7.jpg"
+      },
+      {
+              "id": "hg-576e205d17bc",
+              "name": "Flavius",
+              "aliases": [
+                      "flavius"
+              ],
+              "imageUrl": "/media/576e205d17bc.png"
+      },
+      {
+              "id": "hg-2fd630642361",
+              "name": "Venia",
+              "aliases": [
+                      "venia"
+              ],
+              "imageUrl": "/media/2fd630642361.jpg"
+      },
+      {
+              "id": "hg-f59ea039bf8e",
+              "name": "Octavia",
+              "aliases": [
+                      "octavia"
+              ],
+              "imageUrl": "/media/f59ea039bf8e.png"
+      },
+      {
+              "id": "hg-a8f1ce5173e7",
+              "name": "Cato (lub Brutus) - Marvel",
+              "aliases": [
+                      "district 1"
+              ],
+              "imageUrl": "/media/a8f1ce5173e7.png"
       }
     ]
   },
@@ -21895,6 +22500,159 @@ export const DEFAULT_CATEGORIES = [
           "amy green"
         ],
         "imageUrl": "/media/d442c0608393.jpg"
+      },
+      {
+              "id": "fr-d458864aac21",
+              "name": "Estelle Leonard",
+              "aliases": [
+                      "estelle"
+              ],
+              "imageUrl": "/media/d458864aac21.jpg"
+      },
+      {
+              "id": "fr-f54f23397ea3",
+              "name": "Paolo",
+              "aliases": [
+                      "paolo"
+              ],
+              "imageUrl": "/media/f54f23397ea3.jpg"
+      },
+      {
+              "id": "fr-b4357b825df2",
+              "name": "Julie",
+              "aliases": [
+                      "julie"
+              ],
+              "imageUrl": "/media/b4357b825df2.png"
+      },
+      {
+              "id": "fr-cac723aa1c93",
+              "name": "Bonnie",
+              "aliases": [
+                      "bonnie"
+              ],
+              "imageUrl": "/media/cac723aa1c93.png"
+      },
+      {
+              "id": "fr-5d73cba1f334",
+              "name": "Joshua Burgin",
+              "aliases": [
+                      "joshua"
+              ],
+              "imageUrl": "/media/5d73cba1f334.png"
+      },
+      {
+              "id": "fr-a8ee0751f209",
+              "name": "Elizabeth Stevens",
+              "aliases": [
+                      "elizabeth stevens"
+              ],
+              "imageUrl": "/media/a8ee0751f209.png"
+      },
+      {
+              "id": "fr-23e768907aa4",
+              "name": "Chloe (Ksero)",
+              "aliases": [
+                      "chloe"
+              ],
+              "imageUrl": "/media/23e768907aa4.png"
+      },
+      {
+              "id": "fr-6b15528dc6c1",
+              "name": "Eddie Menuek",
+              "aliases": [
+                      "eddie"
+              ],
+              "imageUrl": "/media/6b15528dc6c1.jpg"
+      },
+      {
+              "id": "fr-ac52abb8cbf0",
+              "name": "Erica (Matka bliźniąt)",
+              "aliases": [
+                      "erica"
+              ],
+              "imageUrl": "/media/ac52abb8cbf0.png"
+      },
+      {
+              "id": "fr-5c1339736a2d",
+              "name": "Gavin Mitchell",
+              "aliases": [
+                      "gavin"
+              ],
+              "imageUrl": "/media/5c1339736a2d.png"
+      },
+      {
+              "id": "fr-7db32b83f7bb",
+              "name": "Mark Robinson",
+              "aliases": [
+                      "mark"
+              ],
+              "imageUrl": "/media/7db32b83f7bb.jpg"
+      },
+      {
+              "id": "fr-35163253f340",
+              "name": "Rachel's Boss Joanna",
+              "aliases": [
+                      "joanna"
+              ],
+              "imageUrl": "/media/35163253f340.png"
+      },
+      {
+              "id": "fr-d8769cb7ffed",
+              "name": "Mr. Treeger",
+              "aliases": [
+                      "treeger",
+                      "mr treeger"
+              ],
+              "imageUrl": "/media/d8769cb7ffed.jpg"
+      },
+      {
+              "id": "fr-51bd33041406",
+              "name": "Smelly Cat",
+              "aliases": [
+                      "smelly cat"
+              ],
+              "imageUrl": "/media/51bd33041406.jpg"
+      },
+      {
+              "id": "fr-2dde488aa7a3",
+              "name": "Geller Cup",
+              "aliases": [
+                      "geller cup"
+              ],
+              "imageUrl": "/media/2dde488aa7a3.jpg"
+      },
+      {
+              "id": "fr-ccd3004e8de9",
+              "name": "Hugsy (Pingwin)",
+              "aliases": [
+                      "hugsy"
+              ],
+              "imageUrl": "/media/ccd3004e8de9.jpg"
+      },
+      {
+              "id": "fr-3d2e6c973744",
+              "name": "Ugly Naked Guy",
+              "aliases": [
+                      "ugly naked guy"
+              ],
+              "imageUrl": "/media/3d2e6c973744.jpg"
+      },
+      {
+              "id": "fr-92820ed34ec2",
+              "name": "Fun Bobby",
+              "aliases": [
+                      "fun bobby"
+              ],
+              "imageUrl": "/media/92820ed34ec2.png"
+      },
+      {
+              "id": "fr-684cc71656a4",
+              "name": "Nora Tyler Bing",
+              "aliases": [
+                      "nora bing"
+              ],
+              "imageUrl": "/media/684cc71656a4.jpg"
       }
     ]
   }
