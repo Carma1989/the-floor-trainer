@@ -478,13 +478,18 @@ input, textarea, select {
 .h-\[330px\] { height: 330px; }
 .w-\[350px\] { width: 350px; }
 .h-\[350px\] { height: 350px; }
+.w-\[365px\] { width: 365px; }
+.h-\[365px\] { height: 365px; }
 .min-h-\[84px\] { min-height: 84px; }
 @media (min-width: 640px) {
   .sm\:w-\[350px\] { width: 350px; }
   .sm\:h-\[350px\] { height: 350px; }
   .sm\:w-\[370px\] { width: 370px; }
   .sm\:h-\[370px\] { height: 370px; }
+  .sm\:w-\[385px\] { width: 385px; }
+  .sm\:h-\[385px\] { height: 385px; }
 }
+.p-0 { padding: 0; }
 .w-11 { width: 2.75rem; }
 .h-11 { height: 2.75rem; }
 .min-h-\[42px\] { min-height: 42px; }

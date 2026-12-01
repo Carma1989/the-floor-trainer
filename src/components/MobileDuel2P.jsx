@@ -850,7 +850,7 @@ export function MobileDuel2P({ categories, selectedCategory, onSelectCategory })
       {/* Card Image */}
       {currentItem && (
         <div className="flex-1 min-h-0 flex items-center justify-center px-2">
-          <div className={`relative w-[240px] h-[240px] sm:w-[272px] sm:h-[272px] shrink-0 rounded-3xl transition-all ${
+          <div className={`relative w-[240px] h-[240px] sm:w-[270px] sm:h-[270px] shrink-0 rounded-3xl transition-all ${
             isPassing ? 'ring-4 ring-rose-500' : view.activePlayer === 1 ? 'ring-4 ring-amber-400/80' : 'ring-4 ring-indigo-500'
           }`}>
             <SmartImage

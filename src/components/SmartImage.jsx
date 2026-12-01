@@ -4,14 +4,14 @@ import { resolveAssetUrl } from '../utils/assets';
 export const LOGO_CATS = new Set(['fashion', 'ai_tools', 'content_tools', 'polish_food_logos']);
 
 export function getCardBg(categoryId) {
-  return LOGO_CATS.has(categoryId) ? 'bg-white' : 'bg-[#0d121f]';
+  return LOGO_CATS.has(categoryId) ? 'bg-white' : 'bg-[#0a1128]';
 }
 
 export function SmartImage({
   src,
   alt = '',
   className = '',
-  cardBg = 'bg-[#0d121f]',
+  cardBg = 'bg-[#0a1128]',
   onReady
 }) {
   const resolvedSrc = resolveAssetUrl(src);
@@ -50,7 +50,7 @@ export function SmartImage({
   return (
     <div className={`relative flex items-center justify-center rounded-3xl overflow-hidden select-none ${effectiveBg} ${className}`}>
       {!loaded && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-[#0d121f]">
+        <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-[#0a1128]">
           <div className="w-8 h-8 rounded-full border-4 border-indigo-500 border-t-transparent animate-spin" />
           <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Ładowanie...</span>
         </div>

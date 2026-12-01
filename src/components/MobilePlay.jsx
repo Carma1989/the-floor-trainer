@@ -196,7 +196,7 @@ export function MobilePlay({ categories, selectedCategory, onSelectCategory, shu
           <div className="flex-1 min-h-0 flex items-center justify-center px-2">
             <div
               onClick={handleRevealOrNext}
-              className={`relative w-[min(88vw,368px)] h-[min(88vw,368px)] sm:w-[392px] sm:h-[392px] shrink-0 transition-all duration-200 rounded-3xl cursor-pointer select-none ${
+              className={`relative w-[365px] h-[365px] sm:w-[385px] sm:h-[385px] shrink-0 transition-all duration-200 rounded-3xl cursor-pointer select-none ${
                 revealed ? 'ring-4 ring-amber-400/80' : ''
               }`}
             >
