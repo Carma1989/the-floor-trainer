@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import { Play, RotateCcw, SkipForward, Trophy, Swords, Wifi, Smartphone, Copy, Check, LogIn } from 'lucide-react';
-import { SmartImage } from './SmartImage';
+import { SmartImage, getCardBg } from './SmartImage';
 import { sound } from '../utils/audio';
 import { resolveAssetUrl } from '../utils/assets';
 import { buildSmartChoices } from '../utils/choices';
@@ -9,7 +9,6 @@ import { connectOnlineRoom, generateRoomCode } from '../utils/onlineRoom';
 const INITIAL_TIME = 45.0;
 const PASS_PENALTY_SECONDS = 3.0;
 const OPTION_LABELS = ['A', 'B', 'C'];
-const LOGO_CATS = new Set(['fashion', 'ai_tools', 'content_tools', 'polish_food_logos']);
 
 export function MobileDuel2P({ categories, selectedCategory, onSelectCategory }) {
   const urlRoom = useMemo(() => new URLSearchParams(window.location.search).get('room') || '', []);
@@ -851,13 +850,13 @@ export function MobileDuel2P({ categories, selectedCategory, onSelectCategory })
       {/* Card Image */}
       {currentItem && (
         <div className="flex-1 min-h-0 flex items-center justify-center px-2">
-          <div className={`relative w-[225px] h-[225px] sm:w-[255px] sm:h-[255px] shrink-0 p-1 rounded-3xl transition-all ${
+          <div className={`relative w-[240px] h-[240px] sm:w-[272px] sm:h-[272px] shrink-0 rounded-3xl transition-all ${
             isPassing ? 'ring-4 ring-rose-500' : view.activePlayer === 1 ? 'ring-4 ring-amber-400/80' : 'ring-4 ring-indigo-500'
           }`}>
             <SmartImage
               src={isPassing && currentItem.revealedImageUrl ? currentItem.revealedImageUrl : currentItem.imageUrl}
               alt="Karta pojedynku"
-              cardBg={LOGO_CATS.has(currentItem.categoryId) ? 'bg-white' : 'bg-slate-900'}
+              cardBg={getCardBg(currentItem.categoryId)}
               className="w-full h-full shadow-2xl border border-slate-800/80"
             />
           </div>

@@ -1,6 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import { Search, X, ArrowLeft, GraduationCap, ChevronRight } from 'lucide-react';
-import { SmartImage } from './SmartImage';
+import { SmartImage, getCardBg } from './SmartImage';
 
 export function MobileBrowse({ categories, onSelectAndGo }) {
   const [query, setQuery] = useState('');
@@ -149,11 +149,11 @@ export function MobileBrowse({ categories, onSelectAndGo }) {
                 key={item.id}
                 className="bg-slate-900 border border-slate-800 rounded-2xl p-2 flex flex-col items-center justify-between"
               >
-                <div className="w-full aspect-square rounded-xl overflow-hidden mb-2 bg-white flex items-center justify-center">
+                <div className={`w-full aspect-square rounded-xl overflow-hidden mb-2 flex items-center justify-center ${getCardBg(openedCategory.id)}`}>
                   <SmartImage
                     src={item.imageUrl}
                     alt={item.name}
-                    cardBg="bg-white"
+                    cardBg={getCardBg(openedCategory.id)}
                     className="w-full h-full"
                   />
                 </div>

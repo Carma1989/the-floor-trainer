@@ -1,11 +1,9 @@
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { Eye, ArrowRight, ChevronLeft, Keyboard, Shuffle } from 'lucide-react';
-import { SmartImage } from './SmartImage';
+import { SmartImage, getCardBg } from './SmartImage';
 import { checkAnswerMatch } from '../data/categories';
 import { sound } from '../utils/audio';
 import { resolveAssetUrl } from '../utils/assets';
-
-const LOGO_CATS = new Set(['fashion', 'ai_tools', 'content_tools', 'polish_food_logos']);
 
 function shuffleArray(arr) {
   const copy = [...arr];
@@ -198,14 +196,14 @@ export function MobilePlay({ categories, selectedCategory, onSelectCategory, shu
           <div className="flex-1 min-h-0 flex items-center justify-center px-2">
             <div
               onClick={handleRevealOrNext}
-              className={`relative w-[350px] h-[350px] sm:w-[370px] sm:h-[370px] shrink-0 p-1 transition-all duration-200 rounded-3xl cursor-pointer select-none ${
+              className={`relative w-[min(88vw,368px)] h-[min(88vw,368px)] sm:w-[392px] sm:h-[392px] shrink-0 transition-all duration-200 rounded-3xl cursor-pointer select-none ${
                 revealed ? 'ring-4 ring-amber-400/80' : ''
               }`}
             >
               <SmartImage
                 src={revealed && currentItem.revealedImageUrl ? currentItem.revealedImageUrl : currentItem.imageUrl}
                 alt="Karta do odgadnięcia"
-                cardBg={LOGO_CATS.has(currentItem.categoryId) ? 'bg-white' : 'bg-slate-900'}
+                cardBg={getCardBg(currentItem.categoryId)}
                 className="w-full h-full shadow-2xl border border-slate-800/80"
               />
             </div>

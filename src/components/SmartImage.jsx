@@ -1,11 +1,17 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { resolveAssetUrl } from '../utils/assets';
 
+export const LOGO_CATS = new Set(['fashion', 'ai_tools', 'content_tools', 'polish_food_logos']);
+
+export function getCardBg(categoryId) {
+  return LOGO_CATS.has(categoryId) ? 'bg-white' : 'bg-[#0d121f]';
+}
+
 export function SmartImage({
   src,
   alt = '',
   className = '',
-  cardBg = 'bg-slate-900',
+  cardBg = 'bg-[#0d121f]',
   onReady
 }) {
   const resolvedSrc = resolveAssetUrl(src);
@@ -44,9 +50,9 @@ export function SmartImage({
   return (
     <div className={`relative flex items-center justify-center rounded-3xl overflow-hidden select-none ${effectiveBg} ${className}`}>
       {!loaded && (
-        <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-slate-100">
-          <div className="w-8 h-8 rounded-full border-4 border-indigo-600 border-t-transparent animate-spin" />
-          <span className="text-[10px] font-bold uppercase tracking-wider text-slate-500">Ładowanie...</span>
+        <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-[#0d121f]">
+          <div className="w-8 h-8 rounded-full border-4 border-indigo-500 border-t-transparent animate-spin" />
+          <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">Ładowanie...</span>
         </div>
       )}
       <img
@@ -64,7 +70,7 @@ export function SmartImage({
           setError(true);
           if (onReady) onReady(true);
         }}
-        className={`w-full h-full object-contain ${isDataSvg ? 'p-0' : 'p-1'} transition-all duration-200 ${
+        className={`w-full h-full object-contain p-0 transition-all duration-200 ${
           loaded ? 'opacity-100 scale-100' : 'opacity-0 scale-95'
         }`}
       />

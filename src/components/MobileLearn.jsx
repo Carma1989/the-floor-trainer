@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { ChevronRight, ChevronLeft, Eye, RotateCw } from 'lucide-react';
-import { SmartImage } from './SmartImage';
+import { SmartImage, getCardBg } from './SmartImage';
 
 export function MobileLearn({ categories, selectedCategory, onSelectCategory }) {
   const [items, setItems] = useState([]);
@@ -10,10 +10,12 @@ export function MobileLearn({ categories, selectedCategory, onSelectCategory }) 
   useEffect(() => {
     let pool = [];
     if (selectedCategory === 'all') {
-      categories.forEach(c => pool.push(...(c.items || [])));
+      categories.forEach(c => {
+        (c.items || []).forEach(it => pool.push({ ...it, categoryId: c.id }));
+      });
     } else {
       const match = categories.find(c => c.id === selectedCategory);
-      if (match) pool = [...(match.items || [])];
+      if (match) pool = (match.items || []).map(it => ({ ...it, categoryId: match.id }));
     }
     setItems(pool);
     setIndex(0);
@@ -79,7 +81,7 @@ export function MobileLearn({ categories, selectedCategory, onSelectCategory }) 
                 <SmartImage
                   src={currentItem.imageUrl}
                   alt="Logo"
-                  cardBg="bg-white"
+                  cardBg={getCardBg(currentItem.categoryId)}
                   className="w-full h-full"
                 />
               </div>
