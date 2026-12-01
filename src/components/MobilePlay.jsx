@@ -7,7 +7,16 @@ import { resolveAssetUrl } from '../utils/assets';
 
 const LOGO_CATS = new Set(['fashion', 'ai_tools', 'content_tools', 'polish_food_logos']);
 
-export function MobilePlay({ categories, selectedCategory, onSelectCategory }) {
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+export function MobilePlay({ categories, selectedCategory, onSelectCategory, shuffleKey = 0 }) {
   const [items, setItems] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [revealed, setRevealed] = useState(false);
@@ -36,12 +45,12 @@ export function MobilePlay({ categories, selectedCategory, onSelectCategory }) {
         }));
       }
     }
-    const shuffled = [...pool].sort(() => Math.random() - 0.5);
+    const shuffled = shuffleArray(pool);
     setItems(shuffled);
     setCurrentIndex(0);
     setRevealed(false);
     setTextInput('');
-  }, [selectedCategory, categories]);
+  }, [selectedCategory, categories, shuffleKey]);
 
   useEffect(() => {
     shufflePool();

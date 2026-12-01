@@ -10,6 +10,7 @@ export default function App() {
   const initialRoom = new URLSearchParams(window.location.search).get('room');
   const [tab, setTab] = useState(initialRoom ? 'duel' : 'play'); // 'play' | 'duel' | 'browse'
   const [selectedCategory, setSelectedCategory] = useState('all');
+  const [playSessionKey, setPlaySessionKey] = useState(0);
   const [isMuted, setIsMuted] = useState(true);
 
   const toggleSound = () => {
@@ -50,7 +51,11 @@ export default function App() {
             <MobilePlay
               categories={DEFAULT_CATEGORIES}
               selectedCategory={selectedCategory}
-              onSelectCategory={setSelectedCategory}
+              shuffleKey={playSessionKey}
+              onSelectCategory={(catId) => {
+                setSelectedCategory(catId);
+                setPlaySessionKey(k => k + 1);
+              }}
             />
           )}
 
@@ -67,6 +72,7 @@ export default function App() {
               categories={DEFAULT_CATEGORIES}
               onSelectAndGo={(catId, targetTab) => {
                 setSelectedCategory(catId);
+                setPlaySessionKey(k => k + 1);
                 setTab(targetTab);
               }}
             />
