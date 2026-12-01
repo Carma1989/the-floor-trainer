@@ -22,6 +22,9 @@ for (const cat of DEFAULT_CATEGORIES) {
     errors.push(`Category missing id or name: ${JSON.stringify(cat)}`);
     continue;
   }
+  if ((cat.items || []).length < 90) {
+    errors.push(`[${cat.id}] Category has only ${(cat.items || []).length} cards (minimum 90 required)`);
+  }
   const catHashes = new Set();
   for (const item of cat.items || []) {
     totalCards++;
