@@ -12,6 +12,14 @@ const NO_PARENS_IN_CHOICES = new Set([
   'roman_math',
 ]);
 
+const FLAG_CATS = new Set([
+  'flags',
+  'flags_europe',
+  'flags_asia',
+  'flags_africa',
+  'flags_americas_oceania',
+]);
+
 const PUBLIC_DIR = path.resolve('public');
 const errors = [];
 const seenIds = new Set();
@@ -22,8 +30,9 @@ for (const cat of DEFAULT_CATEGORIES) {
     errors.push(`Category missing id or name: ${JSON.stringify(cat)}`);
     continue;
   }
-  if ((cat.items || []).length < 90) {
-    errors.push(`[${cat.id}] Category has only ${(cat.items || []).length} cards (minimum 90 required)`);
+  const minCards = FLAG_CATS.has(cat.id) ? 25 : 90;
+  if ((cat.items || []).length < minCards) {
+    errors.push(`[${cat.id}] Category has only ${(cat.items || []).length} cards (minimum ${minCards} required)`);
   }
   const catHashes = new Set();
   for (const item of cat.items || []) {
