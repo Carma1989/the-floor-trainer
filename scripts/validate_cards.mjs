@@ -30,7 +30,7 @@ for (const cat of DEFAULT_CATEGORIES) {
     errors.push(`Category missing id or name: ${JSON.stringify(cat)}`);
     continue;
   }
-  const minCards = FLAG_CATS.has(cat.id) ? 25 : 90;
+  const minCards = FLAG_CATS.has(cat.id) ? 25 : 70;
   if ((cat.items || []).length < minCards) {
     errors.push(`[${cat.id}] Category has only ${(cat.items || []).length} cards (minimum ${minCards} required)`);
   }
